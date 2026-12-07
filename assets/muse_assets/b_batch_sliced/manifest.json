@@ -1,0 +1,662 @@
+{
+  "pieces": {
+    "b1_reflector_l1": {
+      "file": "pieces/b1_reflector_l1.png",
+      "size": [
+        536,
+        394
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-f7af0783-0e9c-4b7d-980c-243f59b74e25.png",
+      "source_box": [
+        86,
+        195,
+        622,
+        589
+      ]
+    },
+    "b1_reflector_l2": {
+      "file": "pieces/b1_reflector_l2.png",
+      "size": [
+        516,
+        450
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-f7af0783-0e9c-4b7d-980c-243f59b74e25.png",
+      "source_box": [
+        727,
+        139,
+        1243,
+        589
+      ]
+    },
+    "b1_reflector_l3": {
+      "file": "pieces/b1_reflector_l3.png",
+      "size": [
+        434,
+        559
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-f7af0783-0e9c-4b7d-980c-243f59b74e25.png",
+      "source_box": [
+        1384,
+        30,
+        1818,
+        589
+      ]
+    },
+    "b1_c_gate_closed": {
+      "file": "pieces/b1_c_gate_closed.png",
+      "size": [
+        673,
+        559
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-f7af0783-0e9c-4b7d-980c-243f59b74e25.png",
+      "source_box": [
+        120,
+        676,
+        793,
+        1235
+      ]
+    },
+    "b1_c_gate_open": {
+      "file": "pieces/b1_c_gate_open.png",
+      "size": [
+        751,
+        574
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-f7af0783-0e9c-4b7d-980c-243f59b74e25.png",
+      "source_box": [
+        1060,
+        660,
+        1811,
+        1234
+      ]
+    },
+    "b3_lift_shaft": {
+      "file": "pieces/b3_lift_shaft.png",
+      "size": [
+        193,
+        621
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        104,
+        43,
+        297,
+        664
+      ]
+    },
+    "b3_well_cover_open": {
+      "file": "pieces/b3_well_cover_open.png",
+      "size": [
+        333,
+        288
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        392,
+        182,
+        725,
+        470
+      ]
+    },
+    "b3_well_cover_closed": {
+      "file": "pieces/b3_well_cover_closed.png",
+      "size": [
+        247,
+        147
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        752,
+        325,
+        999,
+        472
+      ]
+    },
+    "b3_fall_board_closed": {
+      "file": "pieces/b3_fall_board_closed.png",
+      "size": [
+        407,
+        296
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        1056,
+        208,
+        1463,
+        504
+      ]
+    },
+    "b3_fall_board_open": {
+      "file": "pieces/b3_fall_board_open.png",
+      "size": [
+        338,
+        357
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        1493,
+        207,
+        1831,
+        564
+      ]
+    },
+    "b5_sinking_root_platform": {
+      "file": "pieces/b5_sinking_root_platform.png",
+      "size": [
+        790,
+        405
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        71,
+        850,
+        861,
+        1255
+      ]
+    },
+    "b5_moving_root_track": {
+      "file": "pieces/b5_moving_root_track.png",
+      "size": [
+        885,
+        370
+      ],
+      "source_sheet": "media-generation-fastandslow-b-perspective-redo-0-87588284-c96d-4813-a4db-149957899176.png",
+      "source_box": [
+        973,
+        883,
+        1858,
+        1253
+      ]
+    },
+    "b1_light_beam": {
+      "file": "pieces/b1_light_beam.png",
+      "size": [
+        548,
+        132
+      ],
+      "source_sheet": "media-generation-fastandslow-b1-reflector-gate-0-79e31dfb-2c40-4cec-aeba-94bb3ec7967e.png",
+      "source_box": [
+        62,
+        598,
+        610,
+        730
+      ]
+    },
+    "b1_moss_screen_unlit": {
+      "file": "pieces/b1_moss_screen_unlit.png",
+      "size": [
+        503,
+        260
+      ],
+      "source_sheet": "media-generation-fastandslow-b1-reflector-gate-0-79e31dfb-2c40-4cec-aeba-94bb3ec7967e.png",
+      "source_box": [
+        711,
+        524,
+        1214,
+        784
+      ]
+    },
+    "b1_moss_screen_glow": {
+      "file": "pieces/b1_moss_screen_glow.png",
+      "size": [
+        503,
+        260
+      ],
+      "source_sheet": "media-generation-fastandslow-b1-reflector-gate-0-79e31dfb-2c40-4cec-aeba-94bb3ec7967e.png",
+      "source_box": [
+        1341,
+        524,
+        1844,
+        784
+      ]
+    },
+    "b1_moss_screen_full": {
+      "file": "pieces/b1_moss_screen_full.png",
+      "size": [
+        503,
+        300
+      ],
+      "source_sheet": "media-generation-fastandslow-b1-reflector-gate-0-79e31dfb-2c40-4cec-aeba-94bb3ec7967e.png",
+      "source_box": [
+        93,
+        887,
+        596,
+        1187
+      ]
+    },
+    "b3_arena_gate_open": {
+      "file": "pieces/b3_arena_gate_open.png",
+      "size": [
+        396,
+        374
+      ],
+      "source_sheet": "media-generation-fastandslow-b1-sideview-arena-0-b6e5b95e-3363-4665-8f02-d2acade217cf.png",
+      "source_box": [
+        1391,
+        888,
+        1787,
+        1262
+      ]
+    },
+    "b2_net_lake_stele": {
+      "file": "pieces/b2_net_lake_stele.png",
+      "size": [
+        301,
+        353
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        109,
+        20,
+        410,
+        373
+      ]
+    },
+    "b2_origin_stele": {
+      "file": "pieces/b2_origin_stele.png",
+      "size": [
+        314,
+        335
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        585,
+        30,
+        899,
+        365
+      ]
+    },
+    "b2_three_leaf_mural": {
+      "file": "pieces/b2_three_leaf_mural.png",
+      "size": [
+        268,
+        279
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1065,
+        59,
+        1333,
+        338
+      ]
+    },
+    "b2_moon_feedback": {
+      "file": "pieces/b2_moon_feedback.png",
+      "size": [
+        244,
+        318
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1549,
+        40,
+        1793,
+        358
+      ]
+    },
+    "b2_spring_feedback": {
+      "file": "pieces/b2_spring_feedback.png",
+      "size": [
+        434,
+        204
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        43,
+        446,
+        477,
+        650
+      ]
+    },
+    "b6_save_lamp_unlit": {
+      "file": "pieces/b6_save_lamp_unlit.png",
+      "size": [
+        235,
+        284
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        624,
+        389,
+        859,
+        673
+      ]
+    },
+    "b6_save_lamp_lit": {
+      "file": "pieces/b6_save_lamp_lit.png",
+      "size": [
+        239,
+        293
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1078,
+        381,
+        1317,
+        674
+      ]
+    },
+    "b6_climbing_claw": {
+      "file": "pieces/b6_climbing_claw.png",
+      "size": [
+        232,
+        246
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1557,
+        402,
+        1789,
+        648
+      ]
+    },
+    "b6_claw_niche": {
+      "file": "pieces/b6_claw_niche.png",
+      "size": [
+        362,
+        291
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        104,
+        696,
+        466,
+        987
+      ]
+    },
+    "b6_ra_painting_page": {
+      "file": "pieces/b6_ra_painting_page.png",
+      "size": [
+        232,
+        273
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        726,
+        706,
+        958,
+        979
+      ]
+    },
+    "b6_ra_painting_niche": {
+      "file": "pieces/b6_ra_painting_niche.png",
+      "size": [
+        455,
+        285
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1277,
+        706,
+        1732,
+        991
+      ]
+    },
+    "b6_rb_qin_score": {
+      "file": "pieces/b6_rb_qin_score.png",
+      "size": [
+        362,
+        242
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        485,
+        1022,
+        847,
+        1264
+      ]
+    },
+    "b6_rb_qin_platform": {
+      "file": "pieces/b6_rb_qin_platform.png",
+      "size": [
+        367,
+        199
+      ],
+      "source_sheet": "media-generation-fastandslow-b2-b6-steles-rewar-0-2d52e273-f5ba-4bdd-976c-1abd70aa6b29.png",
+      "source_box": [
+        1093,
+        1064,
+        1460,
+        1263
+      ]
+    },
+    "b3_d_release_latch": {
+      "file": "pieces/b3_d_release_latch.png",
+      "size": [
+        132,
+        217
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        214,
+        191,
+        346,
+        408
+      ]
+    },
+    "b3_lift_platform": {
+      "file": "pieces/b3_lift_platform.png",
+      "size": [
+        386,
+        248
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        649,
+        188,
+        1035,
+        436
+      ]
+    },
+    "b3_f_traction_rope": {
+      "file": "pieces/b3_f_traction_rope.png",
+      "size": [
+        139,
+        443
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        1900,
+        69,
+        2039,
+        512
+      ]
+    },
+    "b3_h_latch_closed": {
+      "file": "pieces/b3_h_latch_closed.png",
+      "size": [
+        142,
+        97
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        74,
+        805,
+        216,
+        902
+      ]
+    },
+    "b3_h_latch_open": {
+      "file": "pieces/b3_h_latch_open.png",
+      "size": [
+        170,
+        125
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        295,
+        777,
+        465,
+        902
+      ]
+    },
+    "b3_arena_gate_closed": {
+      "file": "pieces/b3_arena_gate_closed.png",
+      "size": [
+        485,
+        332
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        1173,
+        694,
+        1658,
+        1026
+      ]
+    },
+    "b3_return_ladder": {
+      "file": "pieces/b3_return_ladder.png",
+      "size": [
+        124,
+        349
+      ],
+      "source_sheet": "media-generation-fastandslow-b3-lift-rope-gates-0-6435eae3-3611-4938-adc0-4ef89853104a.png",
+      "source_box": [
+        1758,
+        668,
+        1882,
+        1017
+      ]
+    },
+    "b4_breakable_board_intact": {
+      "file": "pieces/b4_breakable_board_intact.png",
+      "size": [
+        403,
+        67
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        27,
+        175,
+        430,
+        242
+      ]
+    },
+    "b4_breakable_slab_cracked": {
+      "file": "pieces/b4_breakable_slab_cracked.png",
+      "size": [
+        418,
+        74
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        507,
+        172,
+        925,
+        246
+      ]
+    },
+    "b4_breakable_slab_broken": {
+      "file": "pieces/b4_breakable_slab_broken.png",
+      "size": [
+        445,
+        227
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        994,
+        153,
+        1439,
+        380
+      ]
+    },
+    "b4_debris": {
+      "file": "pieces/b4_debris.png",
+      "size": [
+        329,
+        276
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        1530,
+        105,
+        1859,
+        381
+      ]
+    },
+    "b4_breakable_wall_intact": {
+      "file": "pieces/b4_breakable_wall_intact.png",
+      "size": [
+        191,
+        393
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        109,
+        434,
+        300,
+        827
+      ]
+    },
+    "b4_breakable_wall_cracked": {
+      "file": "pieces/b4_breakable_wall_cracked.png",
+      "size": [
+        257,
+        396
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        536,
+        437,
+        793,
+        833
+      ]
+    },
+    "b4_breakable_wall_broken": {
+      "file": "pieces/b4_breakable_wall_broken.png",
+      "size": [
+        398,
+        394
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        965,
+        440,
+        1363,
+        834
+      ]
+    },
+    "b4_rubble": {
+      "file": "pieces/b4_rubble.png",
+      "size": [
+        468,
+        227
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        1413,
+        554,
+        1881,
+        781
+      ]
+    },
+    "b5_root_hanging_point": {
+      "file": "pieces/b5_root_hanging_point.png",
+      "size": [
+        145,
+        358
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        674,
+        897,
+        819,
+        1255
+      ]
+    },
+    "b5_rope_segment": {
+      "file": "pieces/b5_rope_segment.png",
+      "size": [
+        63,
+        355
+      ],
+      "source_sheet": "media-generation-fastandslow-b4-b5-breakable-ro-0-c717beb0-e962-433a-a707-734fca50c132.png",
+      "source_box": [
+        1104,
+        889,
+        1167,
+        1244
+      ]
+    }
+  }
+}

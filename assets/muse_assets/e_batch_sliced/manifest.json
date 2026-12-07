@@ -1,0 +1,559 @@
+{
+  "pieces": {
+    "e_idle_1": {
+      "file": "pieces/e_idle_1.png",
+      "size": [
+        307,
+        249
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        104,
+        37,
+        411,
+        286
+      ],
+      "tail_tip_added": false
+    },
+    "e_idle_2": {
+      "file": "pieces/e_idle_2.png",
+      "size": [
+        320,
+        241
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        839,
+        26,
+        1159,
+        267
+      ],
+      "tail_tip_added": false
+    },
+    "e_idle_3": {
+      "file": "pieces/e_idle_3.png",
+      "size": [
+        301,
+        221
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        1185,
+        45,
+        1486,
+        266
+      ],
+      "tail_tip_added": false
+    },
+    "e_idle_4": {
+      "file": "pieces/e_idle_4.png",
+      "size": [
+        291,
+        216
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        1957,
+        45,
+        2248,
+        261
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_1": {
+      "file": "pieces/e_run_1.png",
+      "size": [
+        383,
+        201
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        110,
+        323,
+        493,
+        524
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_2": {
+      "file": "pieces/e_run_2.png",
+      "size": [
+        382,
+        205
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        550,
+        309,
+        932,
+        514
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_3": {
+      "file": "pieces/e_run_3.png",
+      "size": [
+        391,
+        205
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        993,
+        304,
+        1384,
+        509
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_4": {
+      "file": "pieces/e_run_4.png",
+      "size": [
+        379,
+        187
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        1456,
+        301,
+        1835,
+        488
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_5": {
+      "file": "pieces/e_run_5.png",
+      "size": [
+        384,
+        199
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        1883,
+        309,
+        2267,
+        508
+      ],
+      "tail_tip_added": false
+    },
+    "e_run_6": {
+      "file": "pieces/e_run_6.png",
+      "size": [
+        380,
+        212
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-locomo-0-b16dc982-da43-460f-bbb5-8e9ae9258190.png",
+      "source_box": [
+        2312,
+        293,
+        2692,
+        505
+      ],
+      "tail_tip_added": false
+    },
+    "e_jump_1": {
+      "file": "pieces/e_jump_1.png",
+      "size": [
+        239,
+        273
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        60,
+        813,
+        353,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_jump_2": {
+      "file": "pieces/e_jump_2.png",
+      "size": [
+        235,
+        283
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        371,
+        813,
+        659,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_jump_3": {
+      "file": "pieces/e_jump_3.png",
+      "size": [
+        237,
+        281
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        677,
+        813,
+        968,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_jump_4": {
+      "file": "pieces/e_jump_4.png",
+      "size": [
+        287,
+        247
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        986,
+        813,
+        1272,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_jump_5": {
+      "file": "pieces/e_jump_5.png",
+      "size": [
+        271,
+        273
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        1290,
+        813,
+        1568,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_jump_6": {
+      "file": "pieces/e_jump_6.png",
+      "size": [
+        261,
+        290
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-jump-r-0-62acd106-9f60-44db-b69f-872daec3072e.png",
+      "source_box": [
+        1586,
+        813,
+        1860,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_climb_1": {
+      "file": "pieces/e_climb_1.png",
+      "size": [
+        388,
+        550
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-climb-0-0b72e6e8-267c-4a49-b854-672a6f877b3f.png",
+      "source_box": [
+        106,
+        155,
+        494,
+        705
+      ],
+      "tail_tip_added": false
+    },
+    "e_climb_2": {
+      "file": "pieces/e_climb_2.png",
+      "size": [
+        388,
+        670
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-climb-0-0b72e6e8-267c-4a49-b854-672a6f877b3f.png",
+      "source_box": [
+        607,
+        118,
+        995,
+        788
+      ],
+      "tail_tip_added": false
+    },
+    "e_climb_3": {
+      "file": "pieces/e_climb_3.png",
+      "size": [
+        405,
+        586
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-climb-0-0b72e6e8-267c-4a49-b854-672a6f877b3f.png",
+      "source_box": [
+        1140,
+        123,
+        1545,
+        709
+      ],
+      "tail_tip_added": false
+    },
+    "e_wall_1": {
+      "file": "pieces/e_wall_1.png",
+      "size": [
+        358,
+        522
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-climb-0-0b72e6e8-267c-4a49-b854-672a6f877b3f.png",
+      "source_box": [
+        1704,
+        291,
+        2062,
+        813
+      ],
+      "tail_tip_added": false
+    },
+    "e_wall_2": {
+      "file": "pieces/e_wall_2.png",
+      "size": [
+        370,
+        528
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-climb-0-0b72e6e8-267c-4a49-b854-672a6f877b3f.png",
+      "source_box": [
+        2222,
+        285,
+        2592,
+        813
+      ],
+      "tail_tip_added": false
+    },
+    "e_swim_1": {
+      "file": "pieces/e_swim_1.png",
+      "size": [
+        464,
+        294
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-swim-n-0-31ceb7bd-7bcc-4302-8ca9-ee9b27d0d69b.png",
+      "source_box": [
+        113,
+        571,
+        577,
+        939
+      ],
+      "tail_tip_added": false
+    },
+    "e_swim_2": {
+      "file": "pieces/e_swim_2.png",
+      "size": [
+        463,
+        291
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-swim-n-0-31ceb7bd-7bcc-4302-8ca9-ee9b27d0d69b.png",
+      "source_box": [
+        627,
+        573,
+        1090,
+        937
+      ],
+      "tail_tip_added": false
+    },
+    "e_swim_3": {
+      "file": "pieces/e_swim_3.png",
+      "size": [
+        454,
+        297
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-swim-n-0-31ceb7bd-7bcc-4302-8ca9-ee9b27d0d69b.png",
+      "source_box": [
+        1135,
+        562,
+        1589,
+        926
+      ],
+      "tail_tip_added": false
+    },
+    "e_swim_4": {
+      "file": "pieces/e_swim_4.png",
+      "size": [
+        461,
+        330
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-swim-n-0-31ceb7bd-7bcc-4302-8ca9-ee9b27d0d69b.png",
+      "source_box": [
+        1646,
+        593,
+        2107,
+        923
+      ],
+      "tail_tip_added": false
+    },
+    "e_attack_1": {
+      "file": "pieces/e_attack_1.png",
+      "size": [
+        406,
+        334
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        44,
+        80,
+        450,
+        414
+      ],
+      "tail_tip_added": false
+    },
+    "e_attack_2": {
+      "file": "pieces/e_attack_2.png",
+      "size": [
+        514,
+        298
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        464,
+        116,
+        978,
+        414
+      ],
+      "tail_tip_added": false
+    },
+    "e_attack_3": {
+      "file": "pieces/e_attack_3.png",
+      "size": [
+        519,
+        325
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        1019,
+        89,
+        1538,
+        414
+      ],
+      "tail_tip_added": false
+    },
+    "e_jump_attack_1": {
+      "file": "pieces/e_jump_attack_1.png",
+      "size": [
+        347,
+        407
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        104,
+        439,
+        451,
+        846
+      ],
+      "tail_tip_added": false
+    },
+    "e_jump_attack_2": {
+      "file": "pieces/e_jump_attack_2.png",
+      "size": [
+        413,
+        328
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        510,
+        480,
+        923,
+        808
+      ],
+      "tail_tip_added": false
+    },
+    "e_jump_attack_3": {
+      "file": "pieces/e_jump_attack_3.png",
+      "size": [
+        394,
+        344
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        1016,
+        471,
+        1410,
+        815
+      ],
+      "tail_tip_added": false
+    },
+    "e_interact_1": {
+      "file": "pieces/e_interact_1.png",
+      "size": [
+        251,
+        338
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        1489,
+        533,
+        1740,
+        871
+      ],
+      "tail_tip_added": false
+    },
+    "e_interact_2": {
+      "file": "pieces/e_interact_2.png",
+      "size": [
+        258,
+        278
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        42,
+        939,
+        300,
+        1217
+      ],
+      "tail_tip_added": false
+    },
+    "e_hurt_1": {
+      "file": "pieces/e_hurt_1.png",
+      "size": [
+        326,
+        339
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-hurt-r-0-b4c15ba0-af8a-428d-a65d-cac2c9c6b411.png",
+      "source_box": [
+        1127,
+        808,
+        1484,
+        1173
+      ],
+      "tail_tip_added": true
+    },
+    "e_hurt_2": {
+      "file": "pieces/e_hurt_2.png",
+      "size": [
+        349,
+        321
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-hurt-r-0-b4c15ba0-af8a-428d-a65d-cac2c9c6b411.png",
+      "source_box": [
+        1503,
+        808,
+        1859,
+        1172
+      ],
+      "tail_tip_added": true
+    },
+    "e_rest_1": {
+      "file": "pieces/e_rest_1.png",
+      "size": [
+        266,
+        297
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        1139,
+        942,
+        1405,
+        1239
+      ],
+      "tail_tip_added": false
+    },
+    "e_rest_2": {
+      "file": "pieces/e_rest_2.png",
+      "size": [
+        263,
+        296
+      ],
+      "source_sheet": "media-generation-fastandslow-protagonist-combat-0-ea285a48-80ed-4e75-bccf-0e3e7196e5e8.png",
+      "source_box": [
+        1522,
+        941,
+        1785,
+        1237
+      ],
+      "tail_tip_added": false
+    }
+  }
+}

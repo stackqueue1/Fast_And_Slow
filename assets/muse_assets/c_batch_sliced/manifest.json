@@ -1,0 +1,274 @@
+{
+  "pieces": {
+    "c01_maintenance_niche": {
+      "file": "pieces/c01_maintenance_niche.png",
+      "size": [
+        481,
+        500
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        106,
+        66,
+        587,
+        566
+      ]
+    },
+    "c01_old_ferry_ticket": {
+      "file": "pieces/c01_old_ferry_ticket.png",
+      "size": [
+        352,
+        240
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        74,
+        577,
+        426,
+        817
+      ]
+    },
+    "c01_traveler_carved_stone": {
+      "file": "pieces/c01_traveler_carved_stone.png",
+      "size": [
+        475,
+        267
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        460,
+        575,
+        935,
+        842
+      ]
+    },
+    "c02_watch_platform": {
+      "file": "pieces/c02_watch_platform.png",
+      "size": [
+        344,
+        403
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        993,
+        320,
+        1337,
+        723
+      ]
+    },
+    "c02_laundry_ghost": {
+      "file": "pieces/c02_laundry_ghost.png",
+      "size": [
+        510,
+        485
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        1346,
+        204,
+        1856,
+        689
+      ]
+    },
+    "c02_water_gauge_pillar": {
+      "file": "pieces/c02_water_gauge_pillar.png",
+      "size": [
+        300,
+        741
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        1927,
+        93,
+        2227,
+        834
+      ]
+    },
+    "c03_broken_lamp": {
+      "file": "pieces/c03_broken_lamp.png",
+      "size": [
+        344,
+        593
+      ],
+      "transparent": true,
+      "source_sheet": "media-generation-fastandslow-c1-areas01-03-deco-0-cb4b290c-d774-4285-aec7-769bfb99554f.png",
+      "source_box": [
+        2314,
+        246,
+        2658,
+        839
+      ]
+    },
+    "c04_old_canal": {
+      "file": "pieces/c04_old_canal.png",
+      "size": [
+        628,
+        404
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        22,
+        21,
+        650,
+        425
+      ]
+    },
+    "c04_water_mark_wall": {
+      "file": "pieces/c04_water_mark_wall.png",
+      "size": [
+        730,
+        335
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        600,
+        90,
+        1330,
+        425
+      ]
+    },
+    "c04_still_old_wheel": {
+      "file": "pieces/c04_still_old_wheel.png",
+      "size": [
+        569,
+        404
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        1330,
+        21,
+        1899,
+        425
+      ]
+    },
+    "c05_old_travel_pack": {
+      "file": "pieces/c05_old_travel_pack.png",
+      "size": [
+        400,
+        315
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        650,
+        445,
+        1050,
+        760
+      ]
+    },
+    "c06_tea_niche": {
+      "file": "pieces/c06_tea_niche.png",
+      "size": [
+        380,
+        290
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        180,
+        860,
+        560,
+        1150
+      ]
+    },
+    "c06_two_tea_cups": {
+      "file": "pieces/c06_two_tea_cups.png",
+      "size": [
+        150,
+        90
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        280,
+        1040,
+        430,
+        1130
+      ]
+    },
+    "c06_broken_chess": {
+      "file": "pieces/c06_broken_chess.png",
+      "size": [
+        590,
+        278
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        560,
+        980,
+        1150,
+        1258
+      ]
+    },
+    "c06_companion_silhouettes": {
+      "file": "pieces/c06_companion_silhouettes.png",
+      "size": [
+        270,
+        328
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c2-areas04-06-deco-0-4bb6c45a-1d29-4ab9-85a3-405f793b8148.png",
+      "source_box": [
+        1350,
+        930,
+        1620,
+        1258
+      ]
+    },
+    "c07_forest_viewing_stone": {
+      "file": "pieces/c07_forest_viewing_stone.png",
+      "size": [
+        790,
+        635
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c3-area07-out-deco-0-75a2b87a-7e6c-43ae-97a1-f2579182cc3c.png",
+      "source_box": [
+        69,
+        144,
+        859,
+        779
+      ]
+    },
+    "c_out_cave_mouth_light": {
+      "file": "pieces/c_out_cave_mouth_light.png",
+      "size": [
+        797,
+        637
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c3-area07-out-deco-0-75a2b87a-7e6c-43ae-97a1-f2579182cc3c.png",
+      "source_box": [
+        969,
+        143,
+        1766,
+        780
+      ]
+    },
+    "c_out_forest_edge": {
+      "file": "pieces/c_out_forest_edge.png",
+      "size": [
+        791,
+        637
+      ],
+      "transparent": false,
+      "source_sheet": "media-generation-fastandslow-c3-area07-out-deco-0-75a2b87a-7e6c-43ae-97a1-f2579182cc3c.png",
+      "source_box": [
+        1877,
+        142,
+        2668,
+        779
+      ]
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "pieces": {
+    "d_beetle_idle": {
+      "file": "pieces/d_beetle_idle.png",
+      "size": [
+        900,
+        560
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-0-d0144ff5-4799-4605-80a8-c90e15f6e7c2.png",
+      "source_box": [
+        45,
+        219,
+        945,
+        779
+      ]
+    },
+    "d_snail_idle": {
+      "file": "pieces/d_snail_idle.png",
+      "size": [
+        898,
+        575
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-0-d0144ff5-4799-4605-80a8-c90e15f6e7c2.png",
+      "source_box": [
+        944,
+        194,
+        1842,
+        769
+      ]
+    },
+    "d_frog_idle": {
+      "file": "pieces/d_frog_idle.png",
+      "size": [
+        754,
+        547
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-0-d0144ff5-4799-4605-80a8-c90e15f6e7c2.png",
+      "source_box": [
+        1920,
+        240,
+        2674,
+        787
+      ]
+    },
+    "d_moth_idle": {
+      "file": "pieces/d_moth_idle.png",
+      "size": [
+        846,
+        864
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-0-4db26bd2-ce77-489a-b8fc-44cfd0899f8d.png",
+      "source_box": [
+        70,
+        182,
+        916,
+        1046
+      ]
+    },
+    "d_katydid_idle": {
+      "file": "pieces/d_katydid_idle.png",
+      "size": [
+        883,
+        827
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-0-4db26bd2-ce77-489a-b8fc-44cfd0899f8d.png",
+      "source_box": [
+        986,
+        272,
+        1869,
+        1099
+      ]
+    },
+    "d_beetle_attack_1": {
+      "file": "pieces/d_beetle_attack_1.png",
+      "size": [
+        572,
+        615
+      ],
+      "source_sheet": "media-generation-fastandslow-d-beetle-attack-re-0-737bfc45-b116-4f91-a334-2472e16f3cc4.png",
+      "source_box": [
+        32,
+        120,
+        604,
+        735
+      ]
+    },
+    "d_beetle_attack_2": {
+      "file": "pieces/d_beetle_attack_2.png",
+      "size": [
+        645,
+        504
+      ],
+      "source_sheet": "media-generation-fastandslow-d-beetle-attack-re-0-737bfc45-b116-4f91-a334-2472e16f3cc4.png",
+      "source_box": [
+        592,
+        230,
+        1237,
+        734
+      ]
+    },
+    "d_beetle_attack_3": {
+      "file": "pieces/d_beetle_attack_3.png",
+      "size": [
+        754,
+        401
+      ],
+      "source_sheet": "media-generation-fastandslow-d-beetle-attack-re-0-737bfc45-b116-4f91-a334-2472e16f3cc4.png",
+      "source_box": [
+        1193,
+        295,
+        1947,
+        696
+      ]
+    },
+    "d_beetle_attack_4": {
+      "file": "pieces/d_beetle_attack_4.png",
+      "size": [
+        678,
+        467
+      ],
+      "source_sheet": "media-generation-fastandslow-d-beetle-attack-re-0-737bfc45-b116-4f91-a334-2472e16f3cc4.png",
+      "source_box": [
+        1931,
+        268,
+        2609,
+        735
+      ]
+    },
+    "d_snail_attack_1": {
+      "file": "pieces/d_snail_attack_1.png",
+      "size": [
+        536,
+        412
+      ],
+      "source_sheet": "media-generation-fastandslow-d-snail-attack-red-0-af601b89-ed44-455a-bb6a-0f7ed86066a4.png",
+      "source_box": [
+        13,
+        394,
+        549,
+        806
+      ]
+    },
+    "d_snail_attack_2": {
+      "file": "pieces/d_snail_attack_2.png",
+      "size": [
+        549,
+        417
+      ],
+      "source_sheet": "media-generation-fastandslow-d-snail-attack-red-0-af601b89-ed44-455a-bb6a-0f7ed86066a4.png",
+      "source_box": [
+        563,
+        389,
+        1112,
+        806
+      ]
+    },
+    "d_snail_attack_3": {
+      "file": "pieces/d_snail_attack_3.png",
+      "size": [
+        553,
+        421
+      ],
+      "source_sheet": "media-generation-fastandslow-d-snail-attack-red-0-af601b89-ed44-455a-bb6a-0f7ed86066a4.png",
+      "source_box": [
+        1127,
+        386,
+        1680,
+        822
+      ]
+    },
+    "d_snail_attack_4": {
+      "file": "pieces/d_snail_attack_4.png",
+      "size": [
+        536,
+        431
+      ],
+      "source_sheet": "media-generation-fastandslow-d-snail-attack-red-0-af601b89-ed44-455a-bb6a-0f7ed86066a4.png",
+      "source_box": [
+        1680,
+        386,
+        2216,
+        822
+      ]
+    },
+    "d_frog_attack_1": {
+      "file": "pieces/d_frog_attack_1.png",
+      "size": [
+        417,
+        295
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-a-0-ab6184f1-49f4-4f7e-9e49-294a7628d9d3.png",
+      "source_box": [
+        31,
+        924,
+        448,
+        1219
+      ]
+    },
+    "d_frog_attack_2": {
+      "file": "pieces/d_frog_attack_2.png",
+      "size": [
+        419,
+        354
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-a-0-ab6184f1-49f4-4f7e-9e49-294a7628d9d3.png",
+      "source_box": [
+        532,
+        870,
+        951,
+        1224
+      ]
+    },
+    "d_frog_attack_3": {
+      "file": "pieces/d_frog_attack_3.png",
+      "size": [
+        578,
+        343
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-a-0-ab6184f1-49f4-4f7e-9e49-294a7628d9d3.png",
+      "source_box": [
+        934,
+        852,
+        1512,
+        1195
+      ]
+    },
+    "d_frog_attack_4": {
+      "file": "pieces/d_frog_attack_4.png",
+      "size": [
+        412,
+        294
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-ground-a-0-ab6184f1-49f4-4f7e-9e49-294a7628d9d3.png",
+      "source_box": [
+        1473,
+        924,
+        1885,
+        1218
+      ]
+    },
+    "d_moth_attack_1": {
+      "file": "pieces/d_moth_attack_1.png",
+      "size": [
+        584,
+        400
+      ],
+      "source_sheet": "media-generation-fastandslow-d-moth-attack-redo-0-c39300f6-4056-4fdf-a926-341ca1b06366.png",
+      "source_box": [
+        42,
+        274,
+        626,
+        674
+      ]
+    },
+    "d_moth_attack_2": {
+      "file": "pieces/d_moth_attack_2.png",
+      "size": [
+        691,
+        544
+      ],
+      "source_sheet": "media-generation-fastandslow-d-moth-attack-redo-0-c39300f6-4056-4fdf-a926-341ca1b06366.png",
+      "source_box": [
+        606,
+        232,
+        1297,
+        776
+      ]
+    },
+    "d_moth_attack_3": {
+      "file": "pieces/d_moth_attack_3.png",
+      "size": [
+        590,
+        549
+      ],
+      "source_sheet": "media-generation-fastandslow-d-moth-attack-redo-0-c39300f6-4056-4fdf-a926-341ca1b06366.png",
+      "source_box": [
+        1382,
+        218,
+        1972,
+        767
+      ]
+    },
+    "d_moth_attack_4": {
+      "file": "pieces/d_moth_attack_4.png",
+      "size": [
+        1102,
+        1213
+      ],
+      "source_sheet": "media-generation-fastandslow-d-moth-attack-4-re-0-8e618f57-3bbe-4b56-aaf7-f29a6ed9d4e1.png",
+      "source_box": [
+        0,
+        0,
+        1392,
+        1536
+      ]
+    },
+    "d_katydid_attack_1": {
+      "file": "pieces/d_katydid_attack_1.png",
+      "size": [
+        490,
+        424
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-a-0-8b37ac23-a1a7-47ad-b949-29571b207cff.png",
+      "source_box": [
+        16,
+        650,
+        506,
+        1074
+      ]
+    },
+    "d_katydid_attack_2": {
+      "file": "pieces/d_katydid_attack_2.png",
+      "size": [
+        524,
+        465
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-a-0-8b37ac23-a1a7-47ad-b949-29571b207cff.png",
+      "source_box": [
+        568,
+        578,
+        1092,
+        1043
+      ]
+    },
+    "d_katydid_attack_3": {
+      "file": "pieces/d_katydid_attack_3.png",
+      "size": [
+        615,
+        459
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-a-0-8b37ac23-a1a7-47ad-b949-29571b207cff.png",
+      "source_box": [
+        1127,
+        607,
+        1742,
+        1066
+      ]
+    },
+    "d_katydid_attack_4": {
+      "file": "pieces/d_katydid_attack_4.png",
+      "size": [
+        470,
+        452
+      ],
+      "source_sheet": "media-generation-fastandslow-d-enemies-flying-a-0-8b37ac23-a1a7-47ad-b949-29571b207cff.png",
+      "source_box": [
+        1725,
+        638,
+        2195,
+        1090
+      ]
+    }
+  }
+}

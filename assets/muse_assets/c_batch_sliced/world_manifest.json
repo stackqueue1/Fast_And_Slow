@@ -1,0 +1,114 @@
+{
+  "c01_maintenance_niche": {
+    "file": "pieces_world/c01_maintenance_niche.png",
+    "canvas": [
+      48,
+      48
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      46,
+      48
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "c01_old_ferry_ticket": {
+    "file": "pieces_world/c01_old_ferry_ticket.png",
+    "canvas": [
+      32,
+      24
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      32,
+      22
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "c01_traveler_carved_stone": {
+    "file": "pieces_world/c01_traveler_carved_stone.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      57,
+      32
+    ],
+    "offset": [
+      3,
+      0
+    ]
+  },
+  "c02_watch_platform": {
+    "file": "pieces_world/c02_watch_platform.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      55,
+      64
+    ],
+    "offset": [
+      4,
+      0
+    ]
+  },
+  "c02_laundry_ghost": {
+    "file": "pieces_world/c02_laundry_ghost.png",
+    "canvas": [
+      48,
+      48
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      48,
+      46
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "c02_water_gauge_pillar": {
+    "file": "pieces_world/c02_water_gauge_pillar.png",
+    "canvas": [
+      32,
+      80
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      32,
+      79
+    ],
+    "offset": [
+      0,
+      1
+    ]
+  },
+  "c03_broken_lamp": {
+    "file": "pieces_world/c03_broken_lamp.png",
+    "canvas": [
+      32,
+      56
+    ],
+    "anchor": "bottom_center",
+    "content": [
+      32,
+      55
+    ],
+    "offset": [
+      0,
+      1
+    ]
+  }
+}

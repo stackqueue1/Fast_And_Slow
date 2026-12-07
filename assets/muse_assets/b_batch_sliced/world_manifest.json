@@ -1,0 +1,754 @@
+{
+  "b1_reflector_l1": {
+    "file": "pieces_world/b1_reflector_l1.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      47
+    ],
+    "offset": [
+      0,
+      17
+    ]
+  },
+  "b1_reflector_l2": {
+    "file": "pieces_world/b1_reflector_l2.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      56
+    ],
+    "offset": [
+      0,
+      8
+    ]
+  },
+  "b1_reflector_l3": {
+    "file": "pieces_world/b1_reflector_l3.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      50,
+      64
+    ],
+    "offset": [
+      7,
+      0
+    ]
+  },
+  "b1_light_beam": {
+    "file": "pieces_world/b1_light_beam.png",
+    "canvas": [
+      64,
+      16
+    ],
+    "anchor": "left",
+    "content": [
+      64,
+      15
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b1_moss_screen_unlit": {
+    "file": "pieces_world/b1_moss_screen_unlit.png",
+    "canvas": [
+      96,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      93,
+      48
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "b1_moss_screen_glow": {
+    "file": "pieces_world/b1_moss_screen_glow.png",
+    "canvas": [
+      96,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      93,
+      48
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "b1_moss_screen_full": {
+    "file": "pieces_world/b1_moss_screen_full.png",
+    "canvas": [
+      96,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      80,
+      48
+    ],
+    "offset": [
+      8,
+      0
+    ]
+  },
+  "b1_c_gate_closed": {
+    "file": "pieces_world/b1_c_gate_closed.png",
+    "canvas": [
+      112,
+      80
+    ],
+    "anchor": "bottom",
+    "content": [
+      96,
+      80
+    ],
+    "offset": [
+      8,
+      0
+    ]
+  },
+  "b1_c_gate_open": {
+    "file": "pieces_world/b1_c_gate_open.png",
+    "canvas": [
+      112,
+      80
+    ],
+    "anchor": "bottom",
+    "content": [
+      105,
+      80
+    ],
+    "offset": [
+      3,
+      0
+    ]
+  },
+  "b2_net_lake_stele": {
+    "file": "pieces_world/b2_net_lake_stele.png",
+    "canvas": [
+      32,
+      40
+    ],
+    "anchor": "bottom",
+    "content": [
+      32,
+      38
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "b2_origin_stele": {
+    "file": "pieces_world/b2_origin_stele.png",
+    "canvas": [
+      32,
+      40
+    ],
+    "anchor": "bottom",
+    "content": [
+      32,
+      34
+    ],
+    "offset": [
+      0,
+      6
+    ]
+  },
+  "b2_three_leaf_mural": {
+    "file": "pieces_world/b2_three_leaf_mural.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "anchor": "center",
+    "content": [
+      31,
+      32
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b2_moon_feedback": {
+    "file": "pieces_world/b2_moon_feedback.png",
+    "canvas": [
+      32,
+      40
+    ],
+    "anchor": "bottom",
+    "content": [
+      31,
+      40
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b2_spring_feedback": {
+    "file": "pieces_world/b2_spring_feedback.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      30
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "b6_save_lamp_unlit": {
+    "file": "pieces_world/b6_save_lamp_unlit.png",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      32,
+      39
+    ],
+    "offset": [
+      0,
+      9
+    ]
+  },
+  "b6_save_lamp_lit": {
+    "file": "pieces_world/b6_save_lamp_lit.png",
+    "canvas": [
+      32,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      32,
+      39
+    ],
+    "offset": [
+      0,
+      9
+    ]
+  },
+  "b6_climbing_claw": {
+    "file": "pieces_world/b6_climbing_claw.png",
+    "canvas": [
+      32,
+      32
+    ],
+    "anchor": "center",
+    "content": [
+      30,
+      32
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "b6_claw_niche": {
+    "file": "pieces_world/b6_claw_niche.png",
+    "canvas": [
+      48,
+      40
+    ],
+    "anchor": "bottom",
+    "content": [
+      48,
+      39
+    ],
+    "offset": [
+      0,
+      1
+    ]
+  },
+  "b6_ra_painting_page": {
+    "file": "pieces_world/b6_ra_painting_page.png",
+    "canvas": [
+      32,
+      40
+    ],
+    "anchor": "center",
+    "content": [
+      32,
+      38
+    ],
+    "offset": [
+      0,
+      1
+    ]
+  },
+  "b6_ra_painting_niche": {
+    "file": "pieces_world/b6_ra_painting_niche.png",
+    "canvas": [
+      64,
+      40
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      40
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b6_rb_qin_score": {
+    "file": "pieces_world/b6_rb_qin_score.png",
+    "canvas": [
+      48,
+      32
+    ],
+    "anchor": "center",
+    "content": [
+      48,
+      32
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b6_rb_qin_platform": {
+    "file": "pieces_world/b6_rb_qin_platform.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "anchor": "bottom",
+    "content": [
+      59,
+      32
+    ],
+    "offset": [
+      2,
+      0
+    ]
+  },
+  "b3_d_release_latch": {
+    "file": "pieces_world/b3_d_release_latch.png",
+    "canvas": [
+      16,
+      32
+    ],
+    "anchor": "top",
+    "content": [
+      16,
+      26
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b3_lift_platform": {
+    "file": "pieces_world/b3_lift_platform.png",
+    "canvas": [
+      64,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      41
+    ],
+    "offset": [
+      0,
+      7
+    ]
+  },
+  "b3_lift_shaft": {
+    "file": "pieces_world/b3_lift_shaft.png",
+    "canvas": [
+      32,
+      96
+    ],
+    "anchor": "top",
+    "content": [
+      30,
+      96
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "b3_f_traction_rope": {
+    "file": "pieces_world/b3_f_traction_rope.png",
+    "canvas": [
+      16,
+      64
+    ],
+    "anchor": "top",
+    "content": [
+      16,
+      51
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b3_h_latch_closed": {
+    "file": "pieces_world/b3_h_latch_closed.png",
+    "canvas": [
+      32,
+      16
+    ],
+    "anchor": "center",
+    "content": [
+      23,
+      16
+    ],
+    "offset": [
+      4,
+      0
+    ]
+  },
+  "b3_h_latch_open": {
+    "file": "pieces_world/b3_h_latch_open.png",
+    "canvas": [
+      32,
+      16
+    ],
+    "anchor": "center",
+    "content": [
+      22,
+      16
+    ],
+    "offset": [
+      5,
+      0
+    ]
+  },
+  "b3_well_cover_closed": {
+    "file": "pieces_world/b3_well_cover_closed.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      38
+    ],
+    "offset": [
+      0,
+      26
+    ]
+  },
+  "b3_well_cover_open": {
+    "file": "pieces_world/b3_well_cover_open.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      55
+    ],
+    "offset": [
+      0,
+      9
+    ]
+  },
+  "b3_arena_gate_closed": {
+    "file": "pieces_world/b3_arena_gate_closed.png",
+    "canvas": [
+      80,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      80,
+      55
+    ],
+    "offset": [
+      0,
+      9
+    ]
+  },
+  "b3_arena_gate_open": {
+    "file": "pieces_world/b3_arena_gate_open.png",
+    "canvas": [
+      80,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      68,
+      64
+    ],
+    "offset": [
+      6,
+      0
+    ]
+  },
+  "b3_return_ladder": {
+    "file": "pieces_world/b3_return_ladder.png",
+    "canvas": [
+      16,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      16,
+      45
+    ],
+    "offset": [
+      0,
+      19
+    ]
+  },
+  "b3_fall_board_closed": {
+    "file": "pieces_world/b3_fall_board_closed.png",
+    "canvas": [
+      80,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      80,
+      58
+    ],
+    "offset": [
+      0,
+      6
+    ]
+  },
+  "b3_fall_board_open": {
+    "file": "pieces_world/b3_fall_board_open.png",
+    "canvas": [
+      80,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      61,
+      64
+    ],
+    "offset": [
+      9,
+      0
+    ]
+  },
+  "b4_breakable_board_intact": {
+    "file": "pieces_world/b4_breakable_board_intact.png",
+    "canvas": [
+      64,
+      16
+    ],
+    "anchor": "center",
+    "content": [
+      64,
+      11
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "b4_breakable_slab_cracked": {
+    "file": "pieces_world/b4_breakable_slab_cracked.png",
+    "canvas": [
+      64,
+      16
+    ],
+    "anchor": "center",
+    "content": [
+      64,
+      11
+    ],
+    "offset": [
+      0,
+      2
+    ]
+  },
+  "b4_breakable_slab_broken": {
+    "file": "pieces_world/b4_breakable_slab_broken.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "anchor": "top",
+    "content": [
+      63,
+      32
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b4_debris": {
+    "file": "pieces_world/b4_debris.png",
+    "canvas": [
+      48,
+      40
+    ],
+    "anchor": "center",
+    "content": [
+      48,
+      40
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b4_breakable_wall_intact": {
+    "file": "pieces_world/b4_breakable_wall_intact.png",
+    "canvas": [
+      48,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      31,
+      64
+    ],
+    "offset": [
+      8,
+      0
+    ]
+  },
+  "b4_breakable_wall_cracked": {
+    "file": "pieces_world/b4_breakable_wall_cracked.png",
+    "canvas": [
+      48,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      42,
+      64
+    ],
+    "offset": [
+      3,
+      0
+    ]
+  },
+  "b4_breakable_wall_broken": {
+    "file": "pieces_world/b4_breakable_wall_broken.png",
+    "canvas": [
+      48,
+      64
+    ],
+    "anchor": "bottom",
+    "content": [
+      48,
+      48
+    ],
+    "offset": [
+      0,
+      16
+    ]
+  },
+  "b4_rubble": {
+    "file": "pieces_world/b4_rubble.png",
+    "canvas": [
+      64,
+      32
+    ],
+    "anchor": "bottom",
+    "content": [
+      64,
+      31
+    ],
+    "offset": [
+      0,
+      1
+    ]
+  },
+  "b5_sinking_root_platform": {
+    "file": "pieces_world/b5_sinking_root_platform.png",
+    "canvas": [
+      96,
+      48
+    ],
+    "anchor": "bottom",
+    "content": [
+      94,
+      48
+    ],
+    "offset": [
+      1,
+      0
+    ]
+  },
+  "b5_moving_root_track": {
+    "file": "pieces_world/b5_moving_root_track.png",
+    "canvas": [
+      128,
+      64
+    ],
+    "anchor": "top",
+    "content": [
+      128,
+      54
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b5_root_hanging_point": {
+    "file": "pieces_world/b5_root_hanging_point.png",
+    "canvas": [
+      16,
+      48
+    ],
+    "anchor": "top",
+    "content": [
+      16,
+      40
+    ],
+    "offset": [
+      0,
+      0
+    ]
+  },
+  "b5_rope_segment": {
+    "file": "pieces_world/b5_rope_segment.png",
+    "canvas": [
+      16,
+      64
+    ],
+    "anchor": "top",
+    "content": [
+      11,
+      64
+    ],
+    "offset": [
+      2,
+      0
+    ]
+  }
+}

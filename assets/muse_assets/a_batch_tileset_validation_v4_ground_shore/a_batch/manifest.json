@@ -1,0 +1,932 @@
+{
+  "pieces": [
+    {
+      "name": "a1_ground_left_end",
+      "file": "pieces/a1_ground_left_end.png",
+      "size": [
+        215,
+        231
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ground_mid",
+      "file": "pieces/a1_ground_mid.png",
+      "size": [
+        215,
+        172
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ground_mid_b",
+      "file": "pieces/a1_ground_mid_b.png",
+      "size": [
+        215,
+        174
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ground_inner_corner",
+      "file": "pieces/a1_ground_inner_corner.png",
+      "size": [
+        215,
+        279
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ground_outer_corner",
+      "file": "pieces/a1_ground_outer_corner.png",
+      "size": [
+        215,
+        326
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ground_step",
+      "file": "pieces/a1_ground_step.png",
+      "size": [
+        215,
+        194
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_rock_fill",
+      "file": "pieces/a1_rock_fill.png",
+      "size": [
+        215,
+        298
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a1_ditch",
+      "file": "pieces/a1_ditch.png",
+      "size": [
+        215,
+        302
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_corner_l",
+      "file": "pieces/a2_ceiling_corner_l.png",
+      "size": [
+        215,
+        300
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_edge",
+      "file": "pieces/a2_ceiling_edge.png",
+      "size": [
+        215,
+        254
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_edge_b",
+      "file": "pieces/a2_ceiling_edge_b.png",
+      "size": [
+        215,
+        252
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_arch",
+      "file": "pieces/a2_ceiling_arch.png",
+      "size": [
+        215,
+        276
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_stalactite_s",
+      "file": "pieces/a2_ceiling_stalactite_s.png",
+      "size": [
+        215,
+        213
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_stalactite_l",
+      "file": "pieces/a2_ceiling_stalactite_l.png",
+      "size": [
+        215,
+        327
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_roots",
+      "file": "pieces/a2_ceiling_roots.png",
+      "size": [
+        215,
+        327
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a2_ceiling_roots_b",
+      "file": "pieces/a2_ceiling_roots_b.png",
+      "size": [
+        215,
+        245
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_wall_left",
+      "file": "pieces/a3_wall_left.png",
+      "size": [
+        184,
+        372
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_wall_right",
+      "file": "pieces/a3_wall_right.png",
+      "size": [
+        173,
+        372
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_wall_floor_corner",
+      "file": "pieces/a3_wall_floor_corner.png",
+      "size": [
+        215,
+        372
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_wall_ceiling_corner",
+      "file": "pieces/a3_wall_ceiling_corner.png",
+      "size": [
+        215,
+        285
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_pillar_narrow",
+      "file": "pieces/a3_pillar_narrow.png",
+      "size": [
+        74,
+        372
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_wall_wide",
+      "file": "pieces/a3_wall_wide.png",
+      "size": [
+        160,
+        372
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_rock_shoulder",
+      "file": "pieces/a3_rock_shoulder.png",
+      "size": [
+        215,
+        261
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a3_overhang",
+      "file": "pieces/a3_overhang.png",
+      "size": [
+        215,
+        192
+      ],
+      "source": "A1-A3 sheet"
+    },
+    {
+      "name": "a4_thick_platform_l",
+      "file": "pieces/a4_thick_platform_l.png",
+      "size": [
+        270,
+        266
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_thick_platform_r",
+      "file": "pieces/a4_thick_platform_r.png",
+      "size": [
+        276,
+        266
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_thick_platform_c",
+      "file": "pieces/a4_thick_platform_c.png",
+      "size": [
+        265,
+        264
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_pillar_platform",
+      "file": "pieces/a4_pillar_platform.png",
+      "size": [
+        170,
+        322
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_stone_beam_end",
+      "file": "pieces/a4_stone_beam_end.png",
+      "size": [
+        210,
+        141
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_moss_ridge",
+      "file": "pieces/a4_moss_ridge.png",
+      "size": [
+        211,
+        142
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a5_thin_platform_s",
+      "file": "pieces/a5_thin_platform_s.png",
+      "size": [
+        218,
+        33
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a5_thin_platform_m",
+      "file": "pieces/a5_thin_platform_m.png",
+      "size": [
+        269,
+        35
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a5_thin_platform_l",
+      "file": "pieces/a5_thin_platform_l.png",
+      "size": [
+        405,
+        40
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a4_stone_beam",
+      "file": "pieces/a4_stone_beam.png",
+      "size": [
+        765,
+        177
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_bridge_left",
+      "file": "pieces/a6_bridge_left.png",
+      "size": [
+        294,
+        235
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_bridge_deck",
+      "file": "pieces/a6_bridge_deck.png",
+      "size": [
+        283,
+        50
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_bridge_right",
+      "file": "pieces/a6_bridge_right.png",
+      "size": [
+        269,
+        240
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_bridge_span",
+      "file": "pieces/a6_bridge_span.png",
+      "size": [
+        350,
+        103
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_broken_pier",
+      "file": "pieces/a6_broken_pier.png",
+      "size": [
+        281,
+        208
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a6_old_anchor",
+      "file": "pieces/a6_old_anchor.png",
+      "size": [
+        242,
+        250
+      ],
+      "source": "A4-A6 sheet"
+    },
+    {
+      "name": "a7_water_surface",
+      "file": "pieces/a7_water_surface.png",
+      "size": [
+        450,
+        284
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_water_fill",
+      "file": "pieces/a7_water_fill.png",
+      "size": [
+        442,
+        284
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_water_bank_left",
+      "file": "pieces/a7_water_bank_left.png",
+      "size": [
+        469,
+        284
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_water_bank_right",
+      "file": "pieces/a7_water_bank_right.png",
+      "size": [
+        423,
+        284
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_ripple_1",
+      "file": "pieces/a7_ripple_1.png",
+      "size": [
+        274,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_ripple_2",
+      "file": "pieces/a7_ripple_2.png",
+      "size": [
+        286,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_ripple_3",
+      "file": "pieces/a7_ripple_3.png",
+      "size": [
+        306,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_ripple_4",
+      "file": "pieces/a7_ripple_4.png",
+      "size": [
+        278,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_splash",
+      "file": "pieces/a7_splash.png",
+      "size": [
+        270,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_moon_reflection",
+      "file": "pieces/a7_moon_reflection.png",
+      "size": [
+        318,
+        269
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_water_turbid",
+      "file": "pieces/a7_water_turbid.png",
+      "size": [
+        600,
+        307
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_shallow_bottom",
+      "file": "pieces/a7_shallow_bottom.png",
+      "size": [
+        605,
+        307
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a7_ditch_water",
+      "file": "pieces/a7_ditch_water.png",
+      "size": [
+        598,
+        307
+      ],
+      "source": "A7 water sheet"
+    },
+    {
+      "name": "a8_back_wall",
+      "file": "pieces/a8_back_wall.png",
+      "size": [
+        1920,
+        620
+      ],
+      "source": "A8 sheet top"
+    },
+    {
+      "name": "protagonist_scale_ref",
+      "file": "pieces/protagonist_scale_ref.png",
+      "size": [
+        205,
+        176
+      ],
+      "source": "A8 combo scene"
+    },
+    {
+      "name": "a1_ground_variant_sparse",
+      "file": "pieces/a1_ground_variant_sparse.png",
+      "size": [
+        559,
+        294
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a1_ground_variant_moss",
+      "file": "pieces/a1_ground_variant_moss.png",
+      "size": [
+        555,
+        361
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a1_ground_variant_cracked",
+      "file": "pieces/a1_ground_variant_cracked.png",
+      "size": [
+        562,
+        324
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a4_thick_platform_fixed_center",
+      "file": "pieces/a4_thick_platform_fixed_center.png",
+      "size": [
+        757,
+        371
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a4_thick_platform_fixed_side",
+      "file": "pieces/a4_thick_platform_fixed_side.png",
+      "size": [
+        773,
+        370
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a6_broken_pier_fixed",
+      "file": "pieces/a6_broken_pier_fixed.png",
+      "size": [
+        466,
+        379
+      ],
+      "source": "A-batch correction sheet v2"
+    },
+    {
+      "name": "a1_ground_variant_cracked_rectified",
+      "file": "pieces/a1_ground_variant_cracked_rectified.png",
+      "size": [
+        546,
+        207
+      ],
+      "source": "A-batch correction sheet v2, bottom rectified"
+    },
+    {
+      "name": "a2_ceiling_long_a",
+      "file": "pieces/a2_ceiling_long_a.png",
+      "size": [
+        920,
+        196
+      ],
+      "source": "wall/water/ceiling correction sheet v3"
+    },
+    {
+      "name": "a2_ceiling_long_b",
+      "file": "pieces/a2_ceiling_long_b.png",
+      "size": [
+        916,
+        184
+      ],
+      "source": "wall/water/ceiling correction sheet v3"
+    },
+    {
+      "name": "a3_wall_left_long",
+      "file": "pieces/a3_wall_left_long.png",
+      "size": [
+        252,
+        585
+      ],
+      "source": "wall/water/ceiling correction sheet v3"
+    },
+    {
+      "name": "a3_wall_right_long",
+      "file": "pieces/a3_wall_right_long.png",
+      "size": [
+        252,
+        585
+      ],
+      "source": "wall/water/ceiling correction sheet v3"
+    },
+    {
+      "name": "a7_water_shore_panorama",
+      "file": "pieces/a7_water_shore_panorama.png",
+      "size": [
+        1874,
+        223
+      ],
+      "source": "wall/water/ceiling correction sheet v3"
+    },
+    {
+      "name": "a1_ground_long_a",
+      "file": "pieces/a1_ground_long_a.png",
+      "size": [
+        2151,
+        168
+      ],
+      "source": "ground/shore correction sheet v4"
+    },
+    {
+      "name": "a1_ground_long_b",
+      "file": "pieces/a1_ground_long_b.png",
+      "size": [
+        2151,
+        167
+      ],
+      "source": "ground/shore correction sheet v4"
+    },
+    {
+      "name": "a1_ground_long_c",
+      "file": "pieces/a1_ground_long_c.png",
+      "size": [
+        2151,
+        160
+      ],
+      "source": "ground/shore correction sheet v4"
+    },
+    {
+      "name": "a1_rock_fill_long",
+      "file": "pieces/a1_rock_fill_long.png",
+      "size": [
+        2150,
+        164
+      ],
+      "source": "ground/shore correction sheet v4"
+    },
+    {
+      "name": "a7_water_shore_smooth",
+      "file": "pieces/a7_water_shore_smooth.png",
+      "size": [
+        1535,
+        185
+      ],
+      "source": "ground/shore correction sheet v4"
+    },
+    {
+      "name": "a7_water_bank_left_cutout",
+      "file": "pieces/a7_water_bank_left_cutout.png",
+      "size": [
+        225,
+        199
+      ],
+      "source": "A7 water sheet, shore cutout"
+    },
+    {
+      "name": "a7_water_bank_right_cutout",
+      "file": "pieces/a7_water_bank_right_cutout.png",
+      "size": [
+        204,
+        199
+      ],
+      "source": "A7 water sheet, shore cutout"
+    }
+  ],
+  "atlas_tiles": [
+    {
+      "name": "wall_left_long",
+      "rect": [
+        0,
+        0,
+        64,
+        192
+      ]
+    },
+    {
+      "name": "wall_left_long_b",
+      "rect": [
+        80,
+        0,
+        64,
+        192
+      ]
+    },
+    {
+      "name": "wall_right_long",
+      "rect": [
+        160,
+        0,
+        64,
+        192
+      ]
+    },
+    {
+      "name": "wall_right_long_b",
+      "rect": [
+        240,
+        0,
+        64,
+        192
+      ]
+    },
+    {
+      "name": "water_shore_panorama",
+      "rect": [
+        320,
+        0,
+        352,
+        96
+      ]
+    },
+    {
+      "name": "ground_long_1",
+      "rect": [
+        688,
+        0,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ground_long_2",
+      "rect": [
+        0,
+        208,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ground_long_3",
+      "rect": [
+        272,
+        208,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ground_long_4",
+      "rect": [
+        544,
+        208,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ground_long_5",
+      "rect": [
+        0,
+        288,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ground_long_6",
+      "rect": [
+        272,
+        288,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "rock_fill_long_1",
+      "rect": [
+        544,
+        288,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "rock_fill_long_2",
+      "rect": [
+        0,
+        368,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ceiling_long_a",
+      "rect": [
+        272,
+        368,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "ceiling_long_b",
+      "rect": [
+        544,
+        368,
+        256,
+        64
+      ]
+    },
+    {
+      "name": "thick_platform",
+      "rect": [
+        816,
+        368,
+        96,
+        64
+      ]
+    },
+    {
+      "name": "thick_platform_side",
+      "rect": [
+        928,
+        368,
+        96,
+        64
+      ]
+    },
+    {
+      "name": "broken_pier",
+      "rect": [
+        0,
+        448,
+        80,
+        64
+      ]
+    },
+    {
+      "name": "water_bank_left",
+      "rect": [
+        96,
+        448,
+        64,
+        64
+      ]
+    },
+    {
+      "name": "water_bank_right",
+      "rect": [
+        176,
+        448,
+        64,
+        64
+      ]
+    },
+    {
+      "name": "water_fill_long",
+      "rect": [
+        256,
+        448,
+        128,
+        32
+      ]
+    },
+    {
+      "name": "water_bed_long",
+      "rect": [
+        400,
+        448,
+        128,
+        32
+      ]
+    },
+    {
+      "name": "water_turbid",
+      "rect": [
+        544,
+        448,
+        64,
+        32
+      ]
+    },
+    {
+      "name": "shallow_bottom",
+      "rect": [
+        624,
+        448,
+        64,
+        32
+      ]
+    },
+    {
+      "name": "water_surface_long",
+      "rect": [
+        704,
+        448,
+        128,
+        16
+      ]
+    },
+    {
+      "name": "thin_platform",
+      "rect": [
+        848,
+        448,
+        96,
+        16
+      ]
+    },
+    {
+      "name": "bridge_deck",
+      "rect": [
+        960,
+        448,
+        64,
+        16
+      ]
+    }
+  ],
+  "atlas_size": [
+    1024,
+    512
+  ],
+  "seam_edge_diff": {
+    "ground_long_1": 0.0,
+    "ground_long_2": 0.0,
+    "ground_long_3": 0.0,
+    "ground_long_4": 0.0,
+    "ground_long_5": 0.0,
+    "ground_long_6": 0.0,
+    "bridge_deck": 0.0,
+    "water_surface_long": 0.0,
+    "water_fill_long": 0.0,
+    "water_bed_long": 0.0
+  },
+  "ground_cross_variant_edge_diff_max": 3.4
+}

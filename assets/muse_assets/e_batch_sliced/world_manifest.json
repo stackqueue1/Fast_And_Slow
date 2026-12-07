@@ -1,0 +1,646 @@
+{
+  "pieces": {
+    "e_attack_1": {
+      "file": "pieces_world/e_attack_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        45,
+        37
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_attack",
+      "scale": 0.11076923076923077
+    },
+    "e_attack_2": {
+      "file": "pieces_world/e_attack_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        57,
+        33
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_attack",
+      "scale": 0.11076923076923077
+    },
+    "e_attack_3": {
+      "file": "pieces_world/e_attack_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        57,
+        36
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_attack",
+      "scale": 0.11076923076923077
+    },
+    "e_climb_1": {
+      "file": "pieces_world/e_climb_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        33,
+        47
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_climb",
+      "scale": 0.08532423208191127
+    },
+    "e_climb_2": {
+      "file": "pieces_world/e_climb_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        32,
+        56
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_climb",
+      "scale": 0.08532423208191127
+    },
+    "e_climb_3": {
+      "file": "pieces_world/e_climb_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        35,
+        50
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_climb",
+      "scale": 0.08532423208191127
+    },
+    "e_hurt_1": {
+      "file": "pieces_world/e_hurt_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        36,
+        37
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_hurt",
+      "scale": 0.10909090909090909
+    },
+    "e_hurt_2": {
+      "file": "pieces_world/e_hurt_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        38,
+        35
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_hurt",
+      "scale": 0.10909090909090909
+    },
+    "e_idle_1": {
+      "file": "pieces_world/e_idle_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        48,
+        39
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_idle",
+      "scale": 0.15584415584415584
+    },
+    "e_idle_2": {
+      "file": "pieces_world/e_idle_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        50,
+        38
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_idle",
+      "scale": 0.15584415584415584
+    },
+    "e_idle_3": {
+      "file": "pieces_world/e_idle_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        47,
+        34
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_idle",
+      "scale": 0.15584415584415584
+    },
+    "e_idle_4": {
+      "file": "pieces_world/e_idle_4.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        45,
+        34
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_idle",
+      "scale": 0.15584415584415584
+    },
+    "e_interact_1": {
+      "file": "pieces_world/e_interact_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        29,
+        40
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_interact",
+      "scale": 0.11688311688311688
+    },
+    "e_interact_2": {
+      "file": "pieces_world/e_interact_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        30,
+        32
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_interact",
+      "scale": 0.11688311688311688
+    },
+    "e_jump_1": {
+      "file": "pieces_world/e_jump_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        35,
+        39
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_2": {
+      "file": "pieces_world/e_jump_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        34,
+        41
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_3": {
+      "file": "pieces_world/e_jump_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        34,
+        41
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_4": {
+      "file": "pieces_world/e_jump_4.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        41,
+        36
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_5": {
+      "file": "pieces_world/e_jump_5.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        39,
+        39
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_6": {
+      "file": "pieces_world/e_jump_6.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        38,
+        42
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump",
+      "scale": 0.1444043321299639
+    },
+    "e_jump_attack_1": {
+      "file": "pieces_world/e_jump_attack_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        40,
+        47
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump_attack",
+      "scale": 0.11627906976744186
+    },
+    "e_jump_attack_2": {
+      "file": "pieces_world/e_jump_attack_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        48,
+        38
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump_attack",
+      "scale": 0.11627906976744186
+    },
+    "e_jump_attack_3": {
+      "file": "pieces_world/e_jump_attack_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        46,
+        40
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_jump_attack",
+      "scale": 0.11627906976744186
+    },
+    "e_rest_1": {
+      "file": "pieces_world/e_rest_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        27,
+        30
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_rest",
+      "scale": 0.10118043844856661
+    },
+    "e_rest_2": {
+      "file": "pieces_world/e_rest_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        27,
+        30
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_rest",
+      "scale": 0.10118043844856661
+    },
+    "e_run_1": {
+      "file": "pieces_world/e_run_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        60,
+        32
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_run_2": {
+      "file": "pieces_world/e_run_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        60,
+        32
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_run_3": {
+      "file": "pieces_world/e_run_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        62,
+        32
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_run_4": {
+      "file": "pieces_world/e_run_4.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        60,
+        29
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_run_5": {
+      "file": "pieces_world/e_run_5.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        61,
+        31
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_run_6": {
+      "file": "pieces_world/e_run_6.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        60,
+        33
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_run",
+      "scale": 0.15763546798029557
+    },
+    "e_swim_1": {
+      "file": "pieces_world/e_swim_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        41,
+        26
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_swim",
+      "scale": 0.08798646362098139
+    },
+    "e_swim_2": {
+      "file": "pieces_world/e_swim_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        41,
+        26
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_swim",
+      "scale": 0.08798646362098139
+    },
+    "e_swim_3": {
+      "file": "pieces_world/e_swim_3.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        40,
+        26
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_swim",
+      "scale": 0.08798646362098139
+    },
+    "e_swim_4": {
+      "file": "pieces_world/e_swim_4.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        41,
+        29
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_swim",
+      "scale": 0.08798646362098139
+    },
+    "e_wall_1": {
+      "file": "pieces_world/e_wall_1.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        27,
+        40
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_wall",
+      "scale": 0.0761904761904762
+    },
+    "e_wall_2": {
+      "file": "pieces_world/e_wall_2.png",
+      "canvas": [
+        80,
+        56
+      ],
+      "content": [
+        28,
+        40
+      ],
+      "anchor": [
+        40,
+        52
+      ],
+      "group": "e_wall",
+      "scale": 0.0761904761904762
+    }
+  },
+  "group_scales": {
+    "e_attack": 0.11076923076923077,
+    "e_climb": 0.08532423208191127,
+    "e_hurt": 0.10909090909090909,
+    "e_idle": 0.15584415584415584,
+    "e_interact": 0.11688311688311688,
+    "e_jump": 0.1444043321299639,
+    "e_jump_attack": 0.11627906976744186,
+    "e_rest": 0.10118043844856661,
+    "e_run": 0.15763546798029557,
+    "e_swim": 0.08798646362098139,
+    "e_wall": 0.0761904761904762
+  }
+}
