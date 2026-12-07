@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2240" height="1250" viewBox="0 0 2240 1250">
+<rect width="100%" height="100%" fill="#F0EEE3"/>
+<rect x="0" y="0" width="2240" height="12" fill="#173638" stroke="none" stroke-width="1"/>
+<text x="70" y="44" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="24" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="700">听雨渠  /  七窟一环  /  v2.2</text>
+<text x="67" y="89" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="61" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">06  封根围场</text>
+<text x="690" y="110" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">入口下行，双台围出一块空地</text>
+<text x="70" y="164" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">世界原点 (2560, 704)    ·    局部 1280 × 704 px    ·    网格 64 px</text>
+<rect x="70" y="218" width="1574" height="866" fill="#14292E" stroke="none" stroke-width="1"/>
+<polyline points="149,218 149,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="227,218 227,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="306,218 306,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="385,218 385,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="464,218 464,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="542,218 542,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="621,218 621,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="700,218 700,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="778,218 778,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="857,218 857,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="936,218 936,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1015,218 1015,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1093,218 1093,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1172,218 1172,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1251,218 1251,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1330,218 1330,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1408,218 1408,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1487,218 1487,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="1566,218 1566,1084" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,297 1644,297" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,375 1644,375" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,454 1644,454" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,533 1644,533" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,612 1644,612" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,690 1644,690" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,769 1644,769" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,848 1644,848" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,926 1644,926" fill="none" stroke="#294349" stroke-width="1"/>
+<polyline points="70,1005 1644,1005" fill="none" stroke="#294349" stroke-width="1"/>
+<polygon points="70,651 248,651 270,668 296,716 395,716 453,737 487,780 520,839 561,839 592,769 611,769 611,1084 70,1084" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="70,651 248,651" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<polyline points="296,716 395,716" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<polygon points="70,218 798,218 798,385 762,425 719,475 582,455 497,416 376,438 179,478 70,503" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="916,218 1644,218 1644,534 1601,498 1512,487 1448,528 1350,543 1251,511 1100,522 988,544 949,492 916,394" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="748,364 798,358 798,621 771,660 737,671 723,636 751,561" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="780,660 668,660 673,674 713,683 745,703 780,714" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="780,660 668,660" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<polygon points="916,339 967,380 964,618 947,656 916,676" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="990,658 1118,658 1113,673 1066,683 1029,704 990,716" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="990,658 1118,658" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<polygon points="1473,658 1338,658 1343,673 1392,683 1432,704 1473,716" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1473,658 1338,658" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<polygon points="1644,667 1531,667 1536,682 1577,690 1610,710 1644,721" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1644,667 1531,667" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<rect x="70" y="218" width="39" height="315" fill="#3C5659" stroke="none"/>
+<rect x="70" y="651" width="39" height="433" fill="#3C5659" stroke="none"/>
+<rect x="1605" y="218" width="39" height="433" fill="#3C5659" stroke="none"/>
+<rect x="1605" y="769" width="39" height="315" fill="#3C5659" stroke="none"/>
+<rect x="70" y="218" width="728" height="30" fill="#3C5659" stroke="none"/>
+<rect x="916" y="218" width="728" height="30" fill="#3C5659" stroke="none"/>
+<rect x="70" y="1054" width="1574" height="30" fill="#3C5659" stroke="none"/>
+<polyline points="70,1054 1644,1054" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<rect x="592" y="769" width="1052" height="315" fill="#3C5659" stroke="none"/>
+<polyline points="592,769 1644,769" fill="none" stroke="#B0C1A5" stroke-width="2"/>
+<rect x="985" y="506" width="30" height="263" fill="#C9905E" stroke="none"/>
+<polyline points="989,506 989,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1001,506 1001,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1013,506 1013,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1448" y="506" width="29" height="263" fill="#C9905E" stroke="none"/>
+<polyline points="1451,506 1451,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1464,506 1464,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1476,506 1476,528" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="798" y="230" width="118" height="19" fill="#C9905E" stroke="none"/>
+<polyline points="802,230 802,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="814,230 814,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="826,230 826,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="839,230 839,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="851,230 851,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="863,230 863,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="876,230 876,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="888,230 888,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="900,230 900,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="913,230 913,249" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1578" y="593" width="16" height="74" fill="#BC8F79" stroke="none"/>
+<polyline points="1582,593 1582,615" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="70,635 229,635 354,700 524,823 638,753 983,753 1231,753 1529,753 1644,753" fill="none" stroke="#F5CA78" stroke-width="2.5" stroke-dasharray="10 8"/>
+<polyline points="638,753 706,644 776,602 822,511 898,396 857,219" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<g transform="translate(1278 769) scale(1.23)" fill="#F5F2E6" stroke="#14292E" stroke-width="1"><circle cx="0" cy="-31" r="5"/><path d="M-4 -26 Q0 -28 4 -25 L9 -13 L6 -12 L3 -19 L3 -13 L6 -1 L2 -1 L-1 -11 L-4 0 L-8 0 L-4 -15 L-4 -19 L-8 -13 L-10 -15 Z"/></g>
+<rect x="684" y="626" width="24" height="26" fill="#77E0DB" stroke="#14292E"/>
+<text x="696" y="639" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="middle" dominant-baseline="central">H</text>
+<text x="678" y="639" fill="#F5F2E6" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="end" dominant-baseline="central">井闩</text>
+<rect x="1213" y="735" width="36" height="26" fill="#F5CA78" stroke="#14292E"/>
+<text x="1231" y="748" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="middle" dominant-baseline="central">围场</text>
+<text x="1231" y="724" fill="#F5F2E6" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="middle" dominant-baseline="central">三波 · 15 只</text>
+<rect x="1560" y="633" width="36" height="26" fill="#EEC1AB" stroke="#14292E"/>
+<text x="1578" y="646" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="middle" dominant-baseline="central">T3</text>
+<text x="1554" y="646" fill="#F5F2E6" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="17" text-anchor="end" dominant-baseline="central">茶龛</text>
+<polygon points="346,682 360,705 332,705" fill="#F39C85"/>
+<text x="346" y="698" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="14" text-anchor="middle" dominant-baseline="central">G</text>
+<polygon points="535,649 549,672 521,672" fill="#F39C85"/>
+<text x="535" y="665" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="14" text-anchor="middle" dominant-baseline="central">M</text>
+<polygon points="643,735 657,758 629,758" fill="#F39C85"/>
+<text x="643" y="751" fill="#14292E" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700" font-size="14" text-anchor="middle" dominant-baseline="central">S</text>
+<polyline points="70,533 70,651" fill="none" stroke="#77E0DB" stroke-width="4"/>
+<rect x="84" y="577" width="28" height="28" fill="#77E0DB" stroke="#14292E" stroke-width="1"/>
+<text x="91.0" y="582.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">G</text>
+<polyline points="798,218 916,218" fill="none" stroke="#9AB7A8" stroke-width="4"/>
+<rect x="843" y="231" width="29" height="28" fill="#9AB7A8" stroke="#14292E" stroke-width="1"/>
+<text x="849.5" y="236.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">H</text>
+<polyline points="1644,651 1644,769" fill="none" stroke="#F5CA78" stroke-width="4"/>
+<rect x="1606" y="695" width="20" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="1613.0" y="700.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">I</text>
+<rect x="70" y="218" width="1574" height="866" fill="none" stroke="#173638" stroke-width="2"/>
+<text x="65.5" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">0</text>
+<text x="371.5" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">256</text>
+<text x="686.5" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">512</text>
+<text x="1001.5" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">768</text>
+<text x="1311.5" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">1024</text>
+<text x="1603.0" y="1096" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">1280</text>
+<text x="29.5" y="218" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">0</text>
+<text x="20.5" y="375" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">128</text>
+<text x="20.5" y="533" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">256</text>
+<text x="20.5" y="690" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">384</text>
+<text x="20.5" y="848" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">512</text>
+<text x="20.5" y="1005" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">640</text>
+<rect x="1680" y="218" width="490" height="166" fill="#E0E6DB"/>
+<text x="1702" y="261" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#173638">前室下行</text>
+<text x="1702" y="301" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">沿错落的岩岸进场，入闸前先看到 H</text>
+<text x="1702" y="331" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">井与开闩台。</text>
+<rect x="1680" y="403" width="490" height="166" fill="#E0E6DB"/>
+<text x="1702" y="446" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#173638">围场留空</text>
+<text x="1702" y="486" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">两台从闸墙向内挑出，地面到台面 90</text>
+<text x="1702" y="516" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">px。战场中心留给走位。</text>
+<rect x="1680" y="588" width="490" height="166" fill="#E0E6DB"/>
+<text x="1702" y="631" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#173638">茶龛在后室</text>
+<text x="1702" y="671" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">清场后只留右壁一处查看位，沿地面直接到</text>
+<text x="1702" y="701" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#173638">I。</text>
+<text x="1680" y="794" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">边界接口</text>
+<rect x="1692" y="840" width="28" height="28" fill="#77E0DB" stroke="#14292E" stroke-width="1"/>
+<text x="1699.0" y="845.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">G</text>
+<text x="1735" y="842" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">01 高墙 / 06 前室  (0, 352)</text>
+<rect x="1692" y="887" width="29" height="28" fill="#9AB7A8" stroke="#14292E" stroke-width="1"/>
+<text x="1698.5" y="892.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">H</text>
+<text x="1735" y="889" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">05 石龛 / 06 前室  (640, 0)</text>
+<rect x="1696" y="934" width="20" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="1703.0" y="939.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">I</text>
+<text x="1735" y="936" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">06 后室 / 07 石窟  (1280, 448)</text>
+<rect x="70" y="1154" width="21" height="17" fill="#F5CA78" stroke="none" stroke-width="1"/>
+<text x="100" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">首次主线</text>
+<rect x="279" y="1154" width="21" height="17" fill="#77E0DB" stroke="none" stroke-width="1"/>
+<text x="309" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">取爪后主路</text>
+<rect x="488" y="1154" width="21" height="17" fill="#D9B0FA" stroke="none" stroke-width="1"/>
+<text x="518" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">奖励跑酷</text>
+<rect x="697" y="1154" width="21" height="17" fill="#9AB7A8" stroke="none" stroke-width="1"/>
+<text x="727" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">近路 / 恢复</text>
+<rect x="906" y="1154" width="21" height="17" fill="#ADE7B1" stroke="none" stroke-width="1"/>
+<text x="936" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">存档</text>
+<rect x="1115" y="1154" width="21" height="17" fill="#F39C85" stroke="none" stroke-width="1"/>
+<text x="1145" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">小怪</text>
+<rect x="1324" y="1154" width="21" height="17" fill="#EEC1AB" stroke="none" stroke-width="1"/>
+<text x="1354" y="1151" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">暗门</text>
+<text x="70" y="1210" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#4D696B">白色人影按碰撞身高绘制。岩背暗柱可从前方走过。台底虚线表示可从下方穿过。</text>
+<g id="jump-ruler">
+<rect x="1698" y="134" width="27" height="44" fill="#587C76"/>
+<path d="M1735 67 H1748 M1741 67 V178 M1735 178 H1748" fill="none" stroke="#587C76" stroke-width="2"/>
+<text x="1764" y="102" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#173638">人物碰撞 22 × 36 px</text>
+<text x="1764" y="146" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" fill="#173638">标尺 90 px · 约 2.5 个身高</text>
+<text x="1240" y="1210" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" fill="#173638">本区验收上跳高差  57 / 83 / 89 / 90 px</text>
+</g>
+<defs id="atmosphere"><radialGradient id="lake-mist"><stop stop-color="#90AEA4" stop-opacity=".48"/><stop offset="1" stop-color="#90AEA4" stop-opacity="0"/></radialGradient></defs>
+</svg>

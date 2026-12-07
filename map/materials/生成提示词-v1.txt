@@ -1,0 +1,20 @@
+工具：内置 imagegen
+用途：像素地形材质设定图（概念与视觉规范，不是最终 TileSet）
+日期：2026-11-26
+输出：terrain-materials-v1.png
+
+Use case: stylized-concept.
+Asset type: ONE coherent pixel-art terrain material art-direction sheet for a 2D side-view Chinese cavern platformer, "听雨渠". This is a material design proposal, not a technical map and not a finished auto-tiling atlas.
+Primary request: make the functional differences between cave ground, cave ceiling, water, and jumping platforms instantly legible. Use polished authentic hand-placed-looking chunky pixel art with a consistent visible pixel grid, economical clustered shading, sharp stair-step contours, no antialiasing on the art, no smooth gradients, no brushwork, no 3D perspective. Orthographic side view only.
+Composition: landscape 3:2 large design board, warm ivory surrounding paper, generous margins, dark ink-teal headings. An elegant 2-column by 3-row grid of SIX large numbered sample panels; each sample against a simple flat very dark blue-teal cavern void. Label each with exact short Chinese titles only, large and readable:
+"01 洞窟地表" "02 洞窟天花板" "03 水体" "04 厚岩跳台" "05 单向薄台" "06 洞壁与木桥".
+Below the grid a wide short assembled side-view cavern vignette demonstrating all materials working together, with clear empty gameplay space and no characters. Main title "听雨渠 · 像素地形材质". Small subtitle "踏面清楚 · 岩层厚重 · 水体通透". No additional paragraphs or interface.
+Panel 01: a long thick cross-section of blue-gray layered limestone with a nearly level pale stone lip at its top, sparse olive moss interrupted in patches, dark solid interior; show connected convex and concave corner treatment, NOT cubic Minecraft blocks and NOT grass carpet. Flat readable walkable top, denser texture only below.
+Panel 02: deep solid rock mass fixed to the TOP of its frame, irregular descending stepped rock shelves with a few blunt stalactites and small roots, dimmer shadowed UNDERSIDE, NO pale horizontal rim underneath. A convincing cave roof, physically attached, not floating upside-down grass.
+Panel 03: one calm teal water pool with a 1-2 pixel thin continuous top boundary plus scattered short broken glints, translucent-looking shallow stone bed visible below the water, dark teal deeper fill in broad low contrast blocks; small ripple at one end. NO waterfall or valve machinery, no glowing opaque cyan slab.
+Panel 04: two THICK solid rock ledges jutting from a clearly drawn side wall, strongly attached with broad rock roots, pale flat top lip, rough hanging underside, substantial 32-48 pixel-looking thickness. Clearly fully solid.
+Panel 05: three THIN pale limestone slats viewed exactly edge-on, flat top and narrow 8-12 pixel-looking thickness, little gaps and tiny suspended root attachments at far ends only, central underside open to the void; 2 small muted copper end caps. Strong silhouette distinction from thick platforms. No arrows or written gameplay rules in the art.
+Panel 06: rough solid vertical limestone wall with broad vertical fractures and sparse root crevices, plus a short stable horizontal wooden bridge with readable individual warm muted brown planks and dark support beam. Every solid wall is climbable in the design: DO NOT invent blue slippery or forbidden wall classes.
+Lower vignette: show roof well above a flat clear stone bank, calm shallow pool, a pair of low stepping ledges and a fixed horizontal wooden bridge leading to the right bank. Geometry legible before texture. Background walls are low contrast and dimmer with no bright horizontal edges mistaken for platforms.
+Palette: restrained mineral Chinese cavern tones: deepest #10272D, shadow #233E46, limestone #4B6268 #7C8B84, small warm pale stone highlight #C1C5A4, olive moss #65775A, water #24606B #62A3A4, aged wood #886644. Keep colors desaturated but silhouettes readable. No neon, no treasure, no enemies, no UI, no machinery puzzle, no pipes, no waterwheel puzzle, no labels V1 V2 V3, no mood fog obscuring edges. Only 12-18 perceived base colors in the pixel art, no tiny random noise. Spacious professionally composed game material design sheet.
+

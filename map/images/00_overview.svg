@@ -1,0 +1,508 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2460" height="1340" viewBox="0 0 2460 1340">
+<rect width="100%" height="100%" fill="#F0EEE3"/>
+<rect x="0" y="0" width="2460" height="14" fill="#173638" stroke="none" stroke-width="1"/>
+<text x="72" y="49" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="62" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">听雨渠 · 七窟一环</text>
+<text x="75" y="136" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">真实拼接总图 v2.2  /  7 区同一世界坐标  /  2 处攀爬回访  /  3 个存档点</text>
+<rect x="76" y="242" width="2289" height="629" fill="#3C5659" stroke="none" stroke-width="1"/>
+<rect x="76" y="242" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="277,487 301,483 305,542 273,542" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="379,479 418,478 425,542 375,542" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="76,242 648,242 648,272 565,268 518,263 480,257 390,256 312,258 265,265 202,271 145,286 76,297" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="76,503 186,503 185,508 142,518 110,530 76,537" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="76,503 186,503" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="208,465 311,465 308,472 307,479 302,505 311,513 273,513 281,502 278,480 211,473" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="208,465 311,465" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="333,426 431,426 429,433 422,440 418,505 426,513 369,513 377,502 374,441 335,434" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="333,426 431,426" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="454,399 648,399 648,557 461,557 483,514 479,454 462,425" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="454,399 648,399" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="76,311 115,319 131,345 131,459 113,475 76,489" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="114,354 171,354 169,360 148,369 132,382 114,390" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="114,354 171,354" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="209,267 249,266 243,290 235,298 236,338 224,341 215,323" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="220,336 274,336 272,341 253,345 237,352 220,357" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="220,336 274,336" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="401,329 453,329 468,336 493,329 566,329 566,355 509,358 485,364 444,357 419,349 405,342" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="401,329 453,329" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="493,329 566,329" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="590,291 520,291 522,296 548,301 569,310 590,315" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="590,291 520,291" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="590,266 635,268 635,356 590,353" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<rect x="76" y="242" width="14" height="315" fill="#3C5659" stroke="none"/>
+<rect x="634" y="242" width="14" height="114" fill="#3C5659" stroke="none"/>
+<rect x="634" y="399" width="14" height="158" fill="#3C5659" stroke="none"/>
+<rect x="76" y="242" width="572" height="11" fill="#3C5659" stroke="none"/>
+<rect x="76" y="546" width="122" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="76,546 198,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="240" y="546" width="408" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="240,546 648,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="76" y="542" width="122" height="15" fill="#3C5659" stroke="none"/>
+<polyline points="76,542 198,542" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="240" y="542" width="408" height="15" fill="#3C5659" stroke="none"/>
+<polyline points="240,542 648,542" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="188" y="533" width="68" height="6" fill="#3C5659" stroke="none"/>
+<polyline points="188,533 256,533" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="297" y="328" width="26" height="7" fill="#9F9174" stroke="none"/>
+<polyline points="297,328 323,328" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="352" y="319" width="26" height="7" fill="#9F9174" stroke="none"/>
+<polyline points="352,319 378,319" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="488" y="305" width="33" height="6" fill="#BC8F79" stroke="none"/>
+<polyline points="489,305 489,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="494,305 494,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="498,305 498,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="503,305 503,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="507,305 507,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="512,305 512,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="516,305 516,311" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="566" y="329" width="24" height="6" fill="#C9905E" stroke="none"/>
+<polyline points="567,329 567,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="572,329 572,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="576,329 576,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="581,329 581,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="585,329 585,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="590,329 590,335" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="630" y="356" width="7" height="43" fill="#C9905E" stroke="none"/>
+<polyline points="632,356 632,364" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="636,356 636,364" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="117,473 154,481 368,402 571,385" fill="none" stroke="#CDB361" stroke-width="1"/>
+<polyline points="368,402 391,306 542,281 589,278" fill="none" stroke="#A787C4" stroke-width="1" stroke-dasharray="10 8"/>
+<polyline points="219,551 224,528 161,537 157,497 176,497 222,459 300,459 346,420 419,420 471,394 648,394" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="148,497 137,447 137,372 157,348 196,333 213,307 229,330 266,330 308,322 363,313 418,323 445,323 498,298 529,285 559,285 554,323" fill="none" stroke="#D9B0FA" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="554,323 578,323 578,347 579,394" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="107" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">03  返景苔窟</text>
+<rect x="545" y="315" width="35" height="22" fill="#D9B0FA" stroke="#14292E" stroke-width="1"/>
+<text x="551.5" y="319.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">RA</text>
+<rect x="648" y="242" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="799,466 823,462 816,521 795,521" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="1097,461 1126,459 1118,499 1097,499" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="1024,421 1087,421 1101,412 1096,436 1037,432" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="1122,271 1138,274 1135,308 1126,308" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="648,242 1220,242 1220,288 1137,276 1097,267 1037,262 997,254 913,254 856,257 835,259 782,277 729,272 648,293" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="648,399 758,399 756,405 714,419 682,436 648,445" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="648,399 758,399" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="785,406 1004,406 1004,417 966,415 943,420 924,419 894,417 823,420 786,415" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="785,406 1004,406" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="799,417 829,418 825,457 815,466 817,481 801,484 805,470" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="886,368 936,368 934,373 916,376 901,383 886,387" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="886,368 936,368" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="888,385 898,380 916,406 895,406" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1092,385 1220,385 1220,410 1158,407 1118,399 1092,394" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1092,385 1220,385" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="991,385 1014,385 1014,391 1002,406 991,406" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="991,385 1014,385" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="852,483 905,483 903,491 896,498 892,513 901,521 857,521 865,510 862,499 855,492" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="852,483 905,483" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1113,460 1017,460 1019,465 1056,467 1084,473 1113,477" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1113,460 1017,460" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1094,411 1128,403 1127,466 1110,474 1097,472" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="648,308 706,314 721,325 721,370 700,376 678,360 648,363" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="695,324 756,324 755,330 732,336 714,346 695,352" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="695,324 756,324" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="788,266 810,265 809,315 801,324 790,301" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="796,319 841,319 839,325 823,326 810,332 796,336" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="796,319 841,319" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="957,325 1013,325 1025,315 1029,293 1035,263 1044,263 1048,330 1024,342 987,343 964,336" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="957,325 1013,325" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1066,300 1158,300 1158,333 1105,330 1072,313" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1066,300 1158,300" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1192,280 1207,283 1207,339 1192,334" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<rect x="648" y="242" width="14" height="114" fill="#3C5659" stroke="none"/>
+<rect x="648" y="399" width="14" height="158" fill="#3C5659" stroke="none"/>
+<rect x="1206" y="242" width="14" height="100" fill="#3C5659" stroke="none"/>
+<rect x="1206" y="385" width="14" height="72" fill="#3C5659" stroke="none"/>
+<rect x="1206" y="499" width="14" height="58" fill="#3C5659" stroke="none"/>
+<rect x="648" y="242" width="572" height="11" fill="#3C5659" stroke="none"/>
+<rect x="648" y="546" width="265" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="648,546 913,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="956" y="546" width="264" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="956,546 1220,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="648" y="521" width="265" height="36" fill="#3C5659" stroke="none"/>
+<polyline points="648,521 913,521" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="956" y="499" width="264" height="58" fill="#3C5659" stroke="none"/>
+<polyline points="956,499 1220,499" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="913" y="499" width="43" height="7" fill="#3C5659" stroke="none"/>
+<polyline points="913,499 956,499" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1013" y="422" width="36" height="6" fill="#3C5659" stroke="none"/>
+<polyline points="1013,422 1049,422" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1014,385 1092,404" fill="none" stroke="#CD8A64" stroke-width="1"/>
+<circle cx="974" cy="457" r="21" fill="none" stroke="#8DA7A0" stroke-width="2"/>
+<polyline points="953,457 996,457" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="959,442 990,472" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="974,436 974,478" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="990,442 959,472" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<rect x="937" y="467" width="30" height="27" fill="#366B78" stroke="none"/>
+<polyline points="937,467 967,467" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="941,470 948,470" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="918,504 918,555" fill="none" stroke="#83A299" stroke-width="2"/>
+<polyline points="950,504 950,555" fill="none" stroke="#83A299" stroke-width="2"/>
+<rect x="1191" y="342" width="7" height="43" fill="#C9905E" stroke="none"/>
+<polyline points="1193,342 1193,350" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1197,342 1197,350" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="867" y="314" width="33" height="7" fill="#698B7F" stroke="none"/>
+<polyline points="867,314 900,314" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1158" y="328" width="34" height="6" fill="#C9905E" stroke="none"/>
+<polyline points="1159,328 1159,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1164,328 1164,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1168,328 1168,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1172,328 1172,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1177,328 1177,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1181,328 1181,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1186,328 1186,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1190,328 1190,334" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="869,283 870,314" fill="none" stroke="#A8A391" stroke-width="1"/>
+<polyline points="968,277 970,313" fill="none" stroke="#A8A391" stroke-width="1"/>
+<polyline points="919,398 919,457 954,457 957,467" fill="none" stroke="#CDB361" stroke-width="1"/>
+<polyline points="1043,453 974,453 916,364" fill="none" stroke="#CDB361" stroke-width="1"/>
+<polyline points="648,394 746,394 804,401 916,401 968,401 1001,379 1014,379 1092,379 1220,379" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1220,494 1086,494 966,494 934,494 934,551" fill="none" stroke="#77E0DB" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="842,515 873,478 930,494 1008,494 1055,454 1033,416 1001,379 980,401" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="713,394 725,357 726,330 748,318 780,304 795,298 812,314 872,308 944,308 979,319 1025,316 1031,287 1074,294 1120,294 1150,294 1173,322 1173,342 1169,379" fill="none" stroke="#D9B0FA" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="952,401 923,362" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1002,379 1031,416 1055,454" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="679" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">04  根海悬廊</text>
+<rect x="1082" y="276" width="34" height="22" fill="#D9B0FA" stroke="#14292E" stroke-width="1"/>
+<text x="1089.0" y="280.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">RB</text>
+<rect x="1220" y="242" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="1220,385 1323,385 1321,390 1282,401 1252,414 1220,422" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1220,385 1323,385" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1220,423 1373,423 1371,428 1312,444 1268,462 1220,472" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1220,423 1373,423" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1220,462 1426,462 1425,467 1344,468 1284,473 1220,476" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1220,462 1426,462" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1220,242 1792,242 1792,284 1752,272 1672,287 1605,317 1552,337 1490,323 1449,310 1372,326 1286,334 1220,333" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1552,461 1631,461 1629,469 1616,476 1612,491 1621,499 1564,499 1572,489 1569,477 1555,470" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1552,461 1631,461" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1655,423 1749,423 1749,327 1792,327 1792,499 1661,499 1671,469 1660,446" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1655,423 1749,423" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1749,327 1792,327" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1220" y="242" width="15" height="100" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="385" width="15" height="72" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="499" width="15" height="58" fill="#3C5659" stroke="none"/>
+<rect x="1778" y="242" width="14" height="315" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="242" width="572" height="11" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="546" width="265" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="1220,546 1485,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1528" y="546" width="264" height="11" fill="#3C5659" stroke="none"/>
+<polyline points="1528,546 1792,546" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1220" y="499" width="267" height="58" fill="#3C5659" stroke="none"/>
+<polyline points="1220,499 1487,499" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1528" y="499" width="264" height="58" fill="#3C5659" stroke="none"/>
+<polyline points="1528,499 1792,499" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1485" y="499" width="43" height="8" fill="#3C5659" stroke="none"/>
+<polyline points="1485,499 1528,499" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1762,305 1762,325" fill="none" stroke="#A8A391" stroke-width="1"/>
+<rect x="1485" y="546" width="43" height="7" fill="#C9905E" stroke="none"/>
+<polyline points="1486,546 1486,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1491,546 1491,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1495,546 1495,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1500,546 1500,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1504,546 1504,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1509,546 1509,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1513,546 1513,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1518,546 1518,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1522,546 1522,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1527,546 1527,553" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1240" y="457" width="8" height="42" fill="#C9905E" stroke="none"/>
+<polyline points="1242,457 1242,465" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1246,457 1246,465" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1220,379 1314,379 1357,417 1413,456 1460,494 1506,494 1542,494 1575,456 1623,456 1672,418 1725,418" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1725,418 1743,418 1744,331 1754,321 1762,321" fill="none" stroke="#77E0DB" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1756,321 1740,418 1657,418 1638,494 1506,494 1220,494" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="1251" y="248" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">05  栖云竖井</text>
+<rect x="1491" y="480" width="31" height="22" fill="#ADE7B1" stroke="#14292E" stroke-width="1"/>
+<text x="1497.5" y="484.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">S2</text>
+<rect x="76" y="557" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="76,557 198,557 198,574 171,580 142,602 120,652 107,663 99,780 90,798 76,798" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="240,557 648,557 648,675 588,651 513,640 473,613 365,606 289,617 280,705 265,720 260,622 240,593" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="521,774 591,774 589,782 584,789 580,806 589,814 527,814 536,803 532,790 523,783" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="521,774 591,774" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="215,775 269,775 266,782 260,789 256,806 265,814 220,814 228,803 225,790 218,783" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="215,775 269,775" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="96,735 194,735 193,741 155,749 127,761 96,767" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="96,735 194,735" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="274,695 215,695 216,701 238,708 256,718 274,724" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="274,695 215,695" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="108,655 194,655 193,660 160,666 135,675 108,680" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="108,655 194,655" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="266,614 215,614 217,619 236,623 250,630 266,635" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="266,614 215,614" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="76" y="557" width="14" height="314" fill="#3C5659" stroke="none"/>
+<rect x="634" y="557" width="14" height="214" fill="#3C5659" stroke="none"/>
+<rect x="634" y="814" width="14" height="57" fill="#3C5659" stroke="none"/>
+<rect x="76" y="557" width="122" height="10" fill="#3C5659" stroke="none"/>
+<rect x="240" y="557" width="408" height="10" fill="#3C5659" stroke="none"/>
+<rect x="76" y="861" width="572" height="10" fill="#3C5659" stroke="none"/>
+<polyline points="76,861 648,861" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="76" y="814" width="215" height="57" fill="#3C5659" stroke="none"/>
+<polyline points="76,814 291,814" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="443" y="814" width="205" height="57" fill="#3C5659" stroke="none"/>
+<polyline points="443,814 648,814" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="291" y="870" width="152" height="1" fill="#3C5659" stroke="none"/>
+<polyline points="291,870 443,870" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="199" y="573" width="36" height="6" fill="#3C5659" stroke="none"/>
+<polyline points="199,573 235,573" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="291" y="820" width="152" height="50" fill="#366B78" stroke="none"/>
+<polyline points="291,820 443,820" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="295,823 301,823" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="313,822 320,822" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="331,822 338,822" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="350,824 356,824" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="368,824 375,824" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="386,824 393,824" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="405,823 411,823" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="423,823 430,823" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<rect x="110" y="787" width="5" height="27" fill="#BC8F79" stroke="none"/>
+<polyline points="111,787 111,795" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="385,646 364,817" fill="none" stroke="#CDB361" stroke-width="1"/>
+<polyline points="648,808 608,808 576,769 528,769 493,808 459,808 434,821 300,821 274,808 252,769 180,730 228,689 179,649 229,608 219,567 219,557" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="107" y="563" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">02  沉月暗湖</text>
+<rect x="648" y="557" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="648,557 913,557 913,681 902,668 885,610 810,618 771,647 723,655 687,705 648,722" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="956,557 1220,557 1220,642 1160,632 1110,641 1059,619 981,608 961,681 956,685" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="662,775 756,775 755,780 719,786 692,789 662,789" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="662,775 756,775" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="662,736 715,736 713,742 694,747 679,756 662,761" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="662,736 715,736" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="648" y="557" width="14" height="214" fill="#3C5659" stroke="none"/>
+<rect x="648" y="814" width="14" height="57" fill="#3C5659" stroke="none"/>
+<rect x="1206" y="557" width="14" height="114" fill="#3C5659" stroke="none"/>
+<rect x="1206" y="714" width="14" height="157" fill="#3C5659" stroke="none"/>
+<rect x="648" y="557" width="265" height="10" fill="#3C5659" stroke="none"/>
+<rect x="956" y="557" width="264" height="10" fill="#3C5659" stroke="none"/>
+<rect x="648" y="861" width="572" height="10" fill="#3C5659" stroke="none"/>
+<polyline points="648,861 1220,861" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="648" y="814" width="139" height="57" fill="#3C5659" stroke="none"/>
+<polyline points="648,814 787,814" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="787" y="836" width="28" height="35" fill="#3C5659" stroke="none"/>
+<polyline points="787,836 815,836" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="815" y="814" width="39" height="57" fill="#3C5659" stroke="none"/>
+<polyline points="815,814 854,814" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="854" y="836" width="29" height="35" fill="#3C5659" stroke="none"/>
+<polyline points="854,836 883,836" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="883" y="814" width="226" height="57" fill="#3C5659" stroke="none"/>
+<polyline points="883,814 1109,814" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1109" y="714" width="111" height="157" fill="#3C5659" stroke="none"/>
+<polyline points="1109,714 1220,714" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="715" y="744" width="34" height="6" fill="#BC8F79" stroke="none"/>
+<polyline points="717,744 717,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="721,744 721,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="725,744 725,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="730,744 730,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="734,744 734,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="739,744 739,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="743,744 743,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="748,744 748,750" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="915,572 915,806" fill="none" stroke="#83A299" stroke-width="2"/>
+<polyline points="953,572 953,806" fill="none" stroke="#83A299" stroke-width="2"/>
+<rect x="913" y="810" width="43" height="4" fill="#698B7F" stroke="none"/>
+<polyline points="913,810 956,810" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<circle cx="975" cy="748" r="14" fill="none" stroke="#8DA7A0" stroke-width="2"/>
+<polyline points="961,748 990,748" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="965,738 985,758" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="975,734 975,762" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<polyline points="985,738 965,758" fill="none" stroke="#8DA7A0" stroke-width="1"/>
+<rect x="787" y="839" width="28" height="21" fill="#366B78" stroke="none"/>
+<polyline points="787,839 815,839" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="791,842 798,842" fill="none" stroke="#79A7A9" stroke-width="1"/>
+<polyline points="963,808 892,808 840,808 768,808 717,808 648,808" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1084,808 1105,804 1105,711 1126,708 1220,708" fill="none" stroke="#77E0DB" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="934,567 934,804 963,808" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="679" y="563" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">01  回声栖洞</text>
+<rect x="948" y="795" width="31" height="22" fill="#ADE7B1" stroke="#14292E" stroke-width="1"/>
+<text x="954.5" y="799.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">S1</text>
+<rect x="1220" y="557" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="1220,714 1285,714 1293,720 1303,738 1338,738 1359,745 1372,761 1384,782 1399,782 1410,757 1417,757 1417,871 1220,871" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1220,714 1285,714" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1303,738 1338,738" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1220,557 1485,557 1485,617 1472,632 1456,650 1406,643 1375,629 1332,637 1260,651 1220,660" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1528,557 1792,557 1792,672 1777,659 1744,655 1721,669 1686,675 1649,663 1594,667 1554,675 1540,656 1528,621" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1467,610 1485,608 1485,703 1475,717 1463,721 1458,709 1468,681" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1478,717 1438,717 1439,723 1454,726 1466,733 1478,737" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1478,717 1438,717" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1528,600 1546,616 1545,702 1539,716 1528,723" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polygon points="1555,717 1601,717 1599,722 1582,726 1569,733 1555,738" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1555,717 1601,717" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1730,717 1681,717 1683,722 1701,726 1715,733 1730,738" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1730,717 1681,717" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1792,720 1751,720 1753,725 1768,728 1780,735 1792,740" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1792,720 1751,720" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1220" y="557" width="15" height="114" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="714" width="15" height="157" fill="#3C5659" stroke="none"/>
+<rect x="1778" y="557" width="14" height="157" fill="#3C5659" stroke="none"/>
+<rect x="1778" y="757" width="14" height="114" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="557" width="265" height="10" fill="#3C5659" stroke="none"/>
+<rect x="1528" y="557" width="264" height="10" fill="#3C5659" stroke="none"/>
+<rect x="1220" y="861" width="572" height="10" fill="#3C5659" stroke="none"/>
+<polyline points="1220,861 1792,861" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1410" y="757" width="382" height="114" fill="#3C5659" stroke="none"/>
+<polyline points="1410,757 1792,757" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1553" y="661" width="11" height="96" fill="#C9905E" stroke="none"/>
+<polyline points="1554,661 1554,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1559,661 1559,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1563,661 1563,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1721" y="661" width="11" height="96" fill="#C9905E" stroke="none"/>
+<polyline points="1722,661 1722,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1727,661 1727,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1731,661 1731,669" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1485" y="561" width="43" height="7" fill="#C9905E" stroke="none"/>
+<polyline points="1486,561 1486,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1491,561 1491,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1495,561 1495,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1500,561 1500,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1504,561 1504,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1509,561 1509,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1513,561 1513,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1518,561 1518,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1522,561 1522,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1527,561 1527,568" fill="none" stroke="#765A49" stroke-width="1"/>
+<rect x="1768" y="693" width="6" height="27" fill="#BC8F79" stroke="none"/>
+<polyline points="1770,693 1770,701" fill="none" stroke="#765A49" stroke-width="1"/>
+<polyline points="1220,708 1278,708 1324,732 1385,777 1427,751 1552,751 1642,751 1750,751 1792,751" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="1427,751 1451,711 1477,696 1493,663 1521,622 1506,557" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="1251" y="563" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">06  封根围场</text>
+<rect x="1792" y="557" width="572" height="315" fill="#14292E" stroke="none" stroke-width="1"/>
+<polygon points="1980,760 2022,761 2016,791 2021,807 1976,807 1988,792" fill="#283E42" stroke="#344D50" stroke-width="1"/>
+<polygon points="1792,757 1883,757 1901,771 1938,771 1936,782 1922,794 1919,807 1792,807" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1792,757 1883,757" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1901,771 1938,771" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1964,732 2038,732 2036,739 2018,746 2014,773 2023,781 1981,781 1989,770 1986,747 1966,740" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="1964,732 2038,732" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="2068,707 2365,707 2365,807 2083,807 2073,798 2079,771 2090,756 2088,742 2072,729" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<polyline points="2068,707 2365,707" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polygon points="1792,557 2365,557 2365,655 2311,634 2257,617 2176,626 2129,625 2085,609 2038,616 1991,640 1949,644 1910,633 1863,647 1792,660" fill="#3C5659" stroke="#536D69" stroke-width="1"/>
+<rect x="1792" y="557" width="15" height="157" fill="#3C5659" stroke="none"/>
+<rect x="1792" y="757" width="15" height="114" fill="#3C5659" stroke="none"/>
+<rect x="2350" y="557" width="15" height="107" fill="#3C5659" stroke="none"/>
+<rect x="2350" y="707" width="15" height="164" fill="#3C5659" stroke="none"/>
+<rect x="1792" y="557" width="573" height="10" fill="#3C5659" stroke="none"/>
+<rect x="1792" y="861" width="573" height="10" fill="#3C5659" stroke="none"/>
+<polyline points="1792,861 2365,861" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<rect x="1792" y="807" width="573" height="64" fill="#3C5659" stroke="none"/>
+<polyline points="1792,807 2365,807" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<polyline points="1950,643 1950,671 1956,678" fill="none" stroke="#A8A391" stroke-width="1"/>
+<polyline points="2000,636 2000,654" fill="none" stroke="#A8A391" stroke-width="1"/>
+<rect x="1924" y="803" width="154" height="4" fill="#366B78" stroke="none"/>
+<polyline points="1924,803 2078,803" fill="none" stroke="#B0C1A5" stroke-width="1"/>
+<ellipse cx="2198" cy="676" rx="31.3" ry="17.4" fill="url(#lake-mist)"/>
+<polyline points="1792,751 1881,751 1904,765 1928,765 1978,726 2028,726 2086,701 2192,701 2307,701 2365,701" fill="none" stroke="#F5CA78" stroke-width="1.6" stroke-dasharray="10 8"/>
+<polyline points="2021,801 1959,801 1925,765 1903,765 1875,751" fill="none" stroke="#9AB7A8" stroke-width="1.6" stroke-dasharray="10 8"/>
+<text x="1823" y="563" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" dominant-baseline="text-before-edge" fill="#F5F2E6" font-weight="700">07  水穷石窟</text>
+<polyline points="2278,685 2307,699" fill="none" stroke="#ADE7B1" stroke-width="1"/>
+<rect x="2263" y="674" width="31" height="22" fill="#ADE7B1" stroke="#14292E" stroke-width="1"/>
+<text x="2269.5" y="678.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">S3</text>
+<polyline points="76,242 76,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,242 648,356" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,399 648,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="76,242 648,242" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="76,557 198,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="240,557 648,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,242 648,356" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,399 648,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,242 1220,342" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,385 1220,457" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,499 1220,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,242 1220,242" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,557 913,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="956,557 1220,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,242 1220,342" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,385 1220,457" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,499 1220,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,242 1792,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,242 1792,242" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,557 1485,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1528,557 1792,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="76,557 76,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,557 648,771" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,814 648,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="76,557 198,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="240,557 648,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="76,871 648,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,557 648,771" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,814 648,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,557 1220,671" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,714 1220,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,557 913,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="956,557 1220,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,871 1220,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,557 1220,671" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,714 1220,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,557 1792,714" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,757 1792,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,557 1485,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1528,557 1792,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1220,871 1792,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,557 1792,714" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,757 1792,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="2365,557 2365,664" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="2365,707 2365,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,557 2365,557" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="1792,871 2365,871" fill="none" stroke="#647A76" stroke-width="1"/>
+<polyline points="648,771 648,814" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="634" y="779" width="28" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="641.0" y="784.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">A</text>
+<polyline points="198,557 240,557" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="252" y="543" width="26" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="259.0" y="548.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">B</text>
+<polyline points="648,356 648,399" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="635" y="364" width="26" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="642.0" y="369.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">C</text>
+<polyline points="913,557 955,557" fill="none" stroke="#77E0DB" stroke-width="3"/>
+<rect x="966" y="543" width="28" height="28" fill="#77E0DB" stroke="#14292E" stroke-width="1"/>
+<text x="973.0" y="548.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">D</text>
+<polyline points="1220,342 1220,385" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="1208" y="350" width="24" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="1215.0" y="355.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">E</text>
+<polyline points="1220,456 1220,499" fill="none" stroke="#77E0DB" stroke-width="3"/>
+<rect x="1208" y="464" width="24" height="28" fill="#77E0DB" stroke="#14292E" stroke-width="1"/>
+<text x="1215.0" y="469.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">F</text>
+<polyline points="1220,671 1220,714" fill="none" stroke="#77E0DB" stroke-width="3"/>
+<rect x="1206" y="679" width="28" height="28" fill="#77E0DB" stroke="#14292E" stroke-width="1"/>
+<text x="1213.0" y="684.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">G</text>
+<polyline points="1485,557 1527,557" fill="none" stroke="#9AB7A8" stroke-width="3"/>
+<rect x="1538" y="543" width="29" height="28" fill="#9AB7A8" stroke="#14292E" stroke-width="1"/>
+<text x="1544.5" y="548.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">H</text>
+<polyline points="1792,714 1792,757" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="1782" y="722" width="20" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="1789.0" y="727.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">I</text>
+<polyline points="2365,664 2365,707" fill="none" stroke="#F5CA78" stroke-width="3"/>
+<rect x="2312" y="672" width="54" height="28" fill="#F5CA78" stroke="#14292E" stroke-width="1"/>
+<text x="2319.0" y="677.0" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" dominant-baseline="text-before-edge" fill="#14292E" font-weight="700">OUT</text>
+<text x="60.5" y="205" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">X 0</text>
+<text x="614.5" y="205" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">X 1280</text>
+<text x="1186.5" y="205" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">X 2560</text>
+<text x="1758.5" y="205" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">X 3840</text>
+<text x="2331.5" y="205" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">X 5120</text>
+<text x="12" y="249" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">0</text>
+<text x="12" y="564" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">704</text>
+<text x="12" y="878" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">1408</text>
+<text x="2006.5" y="372" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="29" dominant-baseline="text-before-edge" fill="#BAD1C7" font-weight="700">未开凿岩体</text>
+<text x="1962.5" y="418" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" dominant-baseline="text-before-edge" fill="#BAD1C7" font-weight="400">森林在 07 的 OUT 右侧</text>
+<rect x="76" y="909" width="21" height="17" fill="#F5CA78" stroke="none" stroke-width="1"/>
+<text x="106" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">首次主线</text>
+<rect x="310" y="909" width="21" height="17" fill="#77E0DB" stroke="none" stroke-width="1"/>
+<text x="340" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">取爪后主路</text>
+<rect x="544" y="909" width="21" height="17" fill="#D9B0FA" stroke="none" stroke-width="1"/>
+<text x="574" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">奖励跑酷</text>
+<rect x="778" y="909" width="21" height="17" fill="#9AB7A8" stroke="none" stroke-width="1"/>
+<text x="808" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">近路 / 恢复</text>
+<rect x="1012" y="909" width="21" height="17" fill="#ADE7B1" stroke="none" stroke-width="1"/>
+<text x="1042" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">存档</text>
+<rect x="1246" y="909" width="21" height="17" fill="#F39C85" stroke="none" stroke-width="1"/>
+<text x="1276" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">小怪</text>
+<rect x="1480" y="909" width="21" height="17" fill="#EEC1AB" stroke="none" stroke-width="1"/>
+<text x="1510" y="906" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">暗门</text>
+<rect x="76" y="982" width="750" height="246" fill="#E0E6DB" stroke="none" stroke-width="1"/>
+<text x="101" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">首次通行</text>
+<text x="101" y="1066" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">01 向左进 02，经 B 登井到 03。C 同高接 04，修好水轮桥后</text>
+<text x="101" y="1106" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">从 E 进 05，在后半取得攀爬爪。</text>
+<rect x="849" y="982" width="750" height="246" fill="#E0E6DB" stroke="none" stroke-width="1"/>
+<text x="874" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">拿爪之后</text>
+<text x="874" y="1066" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">从 F 走安全下廊，经 D 回 01。攀高墙进入围场，清场后</text>
+<text x="874" y="1106" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">经 07 出洞。</text>
+<rect x="1622" y="982" width="750" height="246" fill="#E0E6DB" stroke="none" stroke-width="1"/>
+<text x="1647" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="30" dominant-baseline="text-before-edge" fill="#173638" font-weight="700">回访与暗室</text>
+<text x="1647" y="1066" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">两份奖励分别在返景苔窟和根海悬廊。第三石叶位于返景苔窟</text>
+<text x="1647" y="1106" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" dominant-baseline="text-before-edge" fill="#173638" font-weight="400">的上层密室。</text>
+<text x="76" y="1271" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" dominant-baseline="text-before-edge" fill="#4D696B" font-weight="400">统一比例  /  世界范围 5120 × 1408 px  /  横向洞口净高 96 px  /  竖井净宽 96 px</text>
+<defs id="atmosphere"><radialGradient id="lake-mist"><stop stop-color="#90AEA4" stop-opacity=".48"/><stop offset="1" stop-color="#90AEA4" stop-opacity="0"/></radialGradient></defs>
+</svg>

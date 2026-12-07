@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1280" viewBox="0 0 2000 1280">
+<defs><marker id="gold-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#F6CB78"/></marker><marker id="cyan-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#78D8D1"/></marker><marker id="purple-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8Z" fill="#CEB0EC"/></marker></defs>
+<rect x="0" y="0" width="2000" height="1280" rx="0" fill="#F2F0E7" stroke="none"/>
+<rect x="0" y="0" width="2000" height="10" rx="0" fill="#243E3E" stroke="none"/>
+<text x="64" y="62" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="700" fill="#56716F" text-anchor="start">听雨渠 · 七窟一环 / 地图设计 v2.3</text>
+<text x="64" y="132" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="54" font-weight="700" fill="#203B3C" text-anchor="start">04 根海悬廊</text>
+<text x="500" y="130" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="400" fill="#203B3C" text-anchor="start">先看见去路，再决定是否探索</text>
+<rect x="1510" y="50" width="426" height="52" rx="8" fill="#E9DEBD" stroke="none"/>
+<text x="1723" y="84" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#6E5B32" text-anchor="middle">设计提案 · 尚未实装及逐跳复测</text>
+<text x="64" y="184" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#203B3C" text-anchor="start">取消三阀配流。主桥固定平直，E 初始开放；保留 D 近路与 RB 回访。</text>
+<text x="64" y="220" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#56716F" text-anchor="start">局部 1280 × 704 px · 世界原点 (1280, 0) · 角色碰撞 22 × 36 px</text>
+<g transform="translate(64 260)">
+<rect x="0" y="0" width="1280" height="704" rx="0" fill="#172D33" stroke="none"/>
+<polyline points="128,0 128,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="256,0 256,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="384,0 384,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="512,0 512,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="640,0 640,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="768,0 768,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="896,0 896,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1024,0 1024,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1152,0 1152,704" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="0,128 1280,128" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="0,256 1280,256" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="0,384 1280,384" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="0,512 1280,512" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="0,640 1280,640" fill="none" stroke="#254047" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="390,390 438,398 432,624 395,624" fill="#294147" stroke="none"/>
+<polygon points="1085,375 1138,375 1152,576 1098,576" fill="#294147" stroke="none"/>
+<polygon points="0,0 1280,0 1280,68 1110,58 1024,80 840,46 690,63 510,45 340,62 190,43 0,75" fill="#455D60" stroke="#70847D"/>
+<polygon points="0,352 200,352 200,424 148.0,418 76.0,430 0,422" fill="#536A69" stroke="#70847D"/>
+<polyline points="0,352 200,352" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="248,352 720,352 720,396 597.28,390 427.36,402 248,394" fill="#536A69" stroke="#70847D"/>
+<polyline points="248,352 720,352" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="736,320 816,320 816,396 795.2,390 766.4,402 736,394" fill="#536A69" stroke="#70847D"/>
+<polyline points="736,320 816,320" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<rect x="816" y="320" width="240" height="14" rx="0" fill="#B09568" stroke="none"/>
+<polyline points="816,320 1056,320" fill="none" stroke="#E0C58A" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="828,323 828,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="852,323 852,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="876,323 876,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="900,323 900,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="924,323 924,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="948,323 948,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="972,323 972,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="996,323 996,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1020,323 1020,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1044,323 1044,333" fill="none" stroke="#6E604B" stroke-width="1" stroke-linejoin="round"/>
+<polygon points="1056,320 1280,320 1280,385 1221.76,379 1141.12,391 1056,383" fill="#536A69" stroke="#70847D"/>
+<polyline points="1056,320 1280,320" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="0,624 592,624 592,704 438.08,698 224.96,710 0,702" fill="#536A69" stroke="#70847D"/>
+<polyline points="0,624 592,624" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="688,576 1280,576 1280,704 1126.08,698 912.96,710 688,702" fill="#536A69" stroke="#70847D"/>
+<polyline points="688,576 1280,576" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<rect x="520" y="576" width="72" height="12" rx="0" fill="#829A8E" stroke="none"/>
+<polyline points="520,576 592,576" fill="none" stroke="#D1D8B7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="520,593 592,593" fill="none" stroke="#91B1A4" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="592" y="576" width="96" height="14" rx="0" fill="#A99370" stroke="none"/>
+<polyline points="598,590 598,704" fill="none" stroke="#8EAAA2" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="682,590 682,704" fill="none" stroke="#8EAAA2" stroke-width="2" stroke-linejoin="round"/>
+<rect x="592" y="590" width="96" height="114" rx="0" fill="none" stroke="#6D8882"/>
+<rect x="392" y="528" width="128" height="12" rx="0" fill="#829A8E" stroke="none"/>
+<polyline points="392,528 520,528" fill="none" stroke="#D1D8B7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="392,545 520,545" fill="none" stroke="#91B1A4" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="264" y="480" width="128" height="12" rx="0" fill="#829A8E" stroke="none"/>
+<polyline points="264,480 392,480" fill="none" stroke="#D1D8B7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="264,497 392,497" fill="none" stroke="#91B1A4" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<rect x="144" y="432" width="112" height="12" rx="0" fill="#829A8E" stroke="none"/>
+<polyline points="144,432 256,432" fill="none" stroke="#D1D8B7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="144,449 256,449" fill="none" stroke="#91B1A4" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 6"/>
+<polygon points="148,176 184,176 184,288 174.64,282 161.68,294 148,286" fill="#536A69" stroke="#70847D"/>
+<polygon points="148,176 268,176 268,200 236.8,194 193.6,206 148,198" fill="#536A69" stroke="#70847D"/>
+<polyline points="148,176 268,176" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="312,58 350,58 350,280 340.12,274 326.44,286 312,278" fill="#536A69" stroke="#70847D"/>
+<polygon points="350,224 454,224 454,244 426.96,238 389.52,250 350,242" fill="#536A69" stroke="#70847D"/>
+<polyline points="350,224 454,224" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<rect x="520" y="176" width="100" height="12" rx="0" fill="#9B8761" stroke="none"/>
+<polyline points="520,176 620,176" fill="none" stroke="#D1D8B7" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="520,188 620,188" fill="none" stroke="#64533C" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="520,104 520,173" fill="none" stroke="#8D917B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="620,104 620,173" fill="none" stroke="#8D917B" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="484,145 654,145" fill="none" stroke="#CEB0EC" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<polygon points="700,160 828,160 828,178 794.72,172 748.64,184 700,176" fill="#536A69" stroke="#70847D"/>
+<polyline points="700,160 828,160" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="868,60 898,60 898,168 890.2,162 879.4,174 868,166" fill="#536A69" stroke="#70847D"/>
+<polygon points="900,144 1020,144 1020,166 988.8,160 945.6,172 900,164" fill="#536A69" stroke="#70847D"/>
+<polyline points="900,144 1020,144" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1100,120 1194,120 1194,152 1169.56,146 1135.72,158 1100,150" fill="#536A69" stroke="#70847D"/>
+<polyline points="1100,120 1194,120" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1242,120 1248,120 1248,152 1246.44,146 1244.28,158 1242,150" fill="#536A69" stroke="#70847D"/>
+<polyline points="1242,120 1248,120" fill="none" stroke="#C7D0AF" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1248,64 1280,64 1280,160 1271.68,154 1260.16,166 1248,158" fill="#536A69" stroke="#70847D"/>
+<rect x="1132" y="112" width="34" height="8" rx="0" fill="#B69A72" stroke="none"/>
+<rect x="1139" y="120" width="4" height="9" rx="0" fill="#8D775A" stroke="none"/>
+<rect x="1155" y="120" width="4" height="9" rx="0" fill="#8D775A" stroke="none"/>
+<polyline points="18,334 174,334 224,312 270,334 690,334 750,302 1254,302" fill="none" stroke="#F6CB78" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#gold-arrow)"/>
+<polyline points="1252,552 716,552 640,552 640,685" fill="none" stroke="#78D8D1" stroke-width="3" stroke-linejoin="round" stroke-dasharray="12 7" marker-end="url(#cyan-arrow)"/>
+<polyline points="130,329 132,160 238,160 298,160 298,316 366,316 366,208 510,160 610,160 720,144 818,144 840,212 916,212 922,128 1160,104" fill="none" stroke="#CEB0EC" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#purple-arrow)"/>
+<polyline points="1218,137 1218,288" fill="none" stroke="#CEB0EC" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 7" marker-end="url(#purple-arrow)"/>
+<rect x="1194" y="120" width="48" height="14" rx="0" fill="#B09568" stroke="none"/>
+<polyline points="1194,120 1242,120" fill="none" stroke="#E0C58A" stroke-width="2" stroke-linejoin="round"/>
+<rect x="1182" y="109" width="6" height="11" rx="0" fill="#E0C58A" stroke="none"/>
+<polyline points="456,608 556,561 450,510 325,462 204,414 165,342" fill="none" stroke="#91B1A4" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 6"/>
+<text x="310" y="312" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#F6CB78" text-anchor="start">01 首次主线</text>
+<text x="882" y="286" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="700" fill="#E0C58A" text-anchor="start">固定平桥 · 直接通行</text>
+<text x="880" y="530" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#78D8D1" text-anchor="start">02 取爪回程  F → D</text>
+<text x="380" y="92" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#CEB0EC" text-anchor="start">03 RB 回访 · 取得攀爬爪后</text>
+<text x="1100" y="98" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#E8D6F4" text-anchor="start">旧琴台</text>
+<text x="1178" y="212" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" fill="#D3BFDB" text-anchor="end">内侧开回落板</text>
+<text x="1178" y="237" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" fill="#9EB0B3" text-anchor="end">上层与主路断开 ≥160 px</text>
+<text x="469" y="121" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#C3ADC8" text-anchor="start">移动断根</text>
+<text x="74" y="493" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#A5BEB1" text-anchor="start">失足回主层</text>
+<text x="704" y="660" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" fill="#91B1A4" text-anchor="start">下廊保持净空</text>
+<rect x="518" y="331" width="14" height="21" rx="0" fill="#B9B483" stroke="none"/>
+<polyline points="525,331 536,320" fill="none" stroke="#EEE2AB" stroke-width="3" stroke-linejoin="round"/>
+<text x="510" y="285" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#D2E4D8" text-anchor="start">D 解扣一次，升降井开放</text>
+<polyline points="526,294 526,316" fill="none" stroke="#B8C9BB" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="590" y="614" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#D0D9C5" text-anchor="start">升降台</text>
+<rect x="456" y="316" width="22" height="36" rx="4" fill="#F1EDD9" stroke="none"/>
+<text x="447" y="305" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="400" fill="#D9DDCF" text-anchor="start">角色</text>
+<polyline points="0,256 0,352" fill="none" stroke="#F6CB78" stroke-width="5" stroke-linejoin="round"/>
+<rect x="12" y="269" width="34" height="32" rx="3" fill="#F6CB78" stroke="none"/>
+<text x="29" y="292" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#172D33" text-anchor="middle">C</text>
+<polyline points="1280,224 1280,320" fill="none" stroke="#F6CB78" stroke-width="5" stroke-linejoin="round"/>
+<rect x="1232" y="237" width="34" height="32" rx="3" fill="#F6CB78" stroke="none"/>
+<text x="1249" y="260" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#172D33" text-anchor="middle">E</text>
+<polyline points="1280,480 1280,576" fill="none" stroke="#78D8D1" stroke-width="5" stroke-linejoin="round"/>
+<rect x="1232" y="493" width="34" height="32" rx="3" fill="#78D8D1" stroke="none"/>
+<text x="1249" y="516" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#172D33" text-anchor="middle">F</text>
+<polyline points="592,704 688,704" fill="none" stroke="#78D8D1" stroke-width="5" stroke-linejoin="round"/>
+<rect x="622" y="666" width="36" height="32" rx="3" fill="#78D8D1" stroke="none"/>
+<text x="640" y="690" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#172D33" text-anchor="middle">D</text>
+<rect x="0" y="0" width="1280" height="704" rx="0" fill="none" stroke="#486364"/>
+</g>
+<rect x="1388" y="260" width="548" height="158" rx="9" fill="#E6E9DE" stroke="none"/>
+<rect x="1388" y="260" width="6" height="158" rx="0" fill="#C69843" stroke="none"/>
+<text x="1412" y="296" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#C69843" text-anchor="start">01  主层看得见出口</text>
+<text x="1412" y="333" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">C 入场 → 宽梁 → 固定桥 → E。</text>
+<text x="1412" y="363" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">先跨 48 px 缝，再升高 32 px。</text>
+<text x="1412" y="393" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">取消阀台、配重水箱及水路连线。</text>
+<rect x="1388" y="438" width="548" height="158" rx="9" fill="#E6E9DE" stroke="none"/>
+<rect x="1388" y="438" width="6" height="158" rx="0" fill="#327F7D" stroke="none"/>
+<text x="1412" y="474" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#327F7D" text-anchor="start">02  下层只负责回程</text>
+<text x="1412" y="511" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">F 到 D 保留连续的水平通道。</text>
+<text x="1412" y="541" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">D 从主层解扣一次即可使用。</text>
+<text x="1412" y="571" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">落到下层，可沿左侧台阶返回。</text>
+<rect x="1388" y="616" width="548" height="158" rx="9" fill="#E6E9DE" stroke="none"/>
+<rect x="1388" y="616" width="6" height="158" rx="0" fill="#7B659C" stroke="none"/>
+<text x="1412" y="652" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#7B659C" text-anchor="start">03  顶层保留能力挑战</text>
+<text x="1412" y="689" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">拿爪后挑战 RB，主线无需进入。</text>
+<text x="1412" y="719" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">移动断根、宽休息台、旧琴台。</text>
+<text x="1412" y="749" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#203B3C" text-anchor="start">终点单向回落 E 前，不逆跑。</text>
+<text x="1388" y="823" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#203B3C" text-anchor="start">四个接口完全保留</text>
+<text x="1388" y="861" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#4E6866" text-anchor="start">C  左侧 (0, 352) → 03 苔窟</text>
+<text x="1388" y="892" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#4E6866" text-anchor="start">E  右侧 (1280, 320) → 05 竖井</text>
+<text x="1388" y="923" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#4E6866" text-anchor="start">F  右侧 (1280, 576) ← 05 回程</text>
+<text x="1388" y="954" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#4E6866" text-anchor="start">D  底部 (640, 704) ↕ 01 栖洞</text>
+<text x="64" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#203B3C" text-anchor="start">读图规则</text>
+<rect x="208" y="989" width="23" height="23" rx="0" fill="#F6CB78" stroke="none"/>
+<text x="242" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#203B3C" text-anchor="start">实线箭头：首次主线</text>
+<rect x="585" y="989" width="23" height="23" rx="0" fill="#78D8D1" stroke="none"/>
+<text x="619" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#203B3C" text-anchor="start">长虚线：取爪回程</text>
+<rect x="965" y="989" width="23" height="23" rx="0" fill="#CEB0EC" stroke="none"/>
+<text x="999" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#203B3C" text-anchor="start">短虚线：RB 回访</text>
+<rect x="1345" y="989" width="23" height="23" rx="0" fill="#91B1A4" stroke="none"/>
+<text x="1379" y="1009" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#203B3C" text-anchor="start">点线：失足恢复</text>
+<rect x="64" y="1040" width="1872" height="154" rx="10" fill="#E5E6DC" stroke="none"/>
+<text x="88" y="1078" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#203B3C" text-anchor="start">地形与材质分开设计</text>
+<text x="88" y="1116" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#203B3C" text-anchor="start">厚岩体与实底木台＝实体；台底虚线＝可从下方跳上；暗柱＝后景。全部实体侧墙仍可攀。</text>
+<text x="88" y="1156" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22" font-weight="400" fill="#4E6866" text-anchor="start">本图用于确定路线和空间层级。像素材质另见 materials/像素地形材质方案-v1.md。</text>
+<text x="64" y="1240" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#6D725F" text-anchor="start">2026-11-27  ·  v2.3 方案图未接入 Godot，尺寸与连续跑酷需在白盒中重新验收。</text>
+</svg>
